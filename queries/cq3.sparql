@@ -1,0 +1,41 @@
+# ==============================================================================
+# Competency Question 3 (CQ3) — SPARQL Query 1
+# ==============================================================================
+# Formalism: SPARQL
+# Why SPARQL fits: Requires multi-entity graph joins, GROUP BY aggregation,
+#                  COUNT(DISTINCT ...), AVG() arithmetic, HAVING, and ORDER BY.
+#
+# Natural Language Question:
+#   Which artists have released multiple albums or full-length works in the
+#   knowledge base, how many tracks are recorded across their albums, and
+#   what is their average track duration in seconds?
+#
+# How to Run:
+#   python queries/run_sparql.py   (or paste into Protégé SPARQL Query tab)
+#
+# Expected Result (6 multi-album artists ordered by track count):
+#   Daft Punk    | 2 albums | 4 tracks | Avg: 313s
+#   Eminem       | 2 albums | 4 tracks | Avg: 330s
+#   Queen        | 2 albums | 4 tracks | Avg: 219s
+#   Coldplay     | 2 albums | 3 tracks | Avg: 276s
+#   Rosalía      | 2 albums | 3 tracks | Avg: 160s
+#   Taylor Swift | 2 albums | 3 tracks | Avg: 217s
+# ==============================================================================
+
+PREFIX mo: <http://www.semanticweb.org/ontologies/2026/music-ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?artistName
+       (COUNT(DISTINCT ?album) AS ?albumCount)
+       (COUNT(?track) AS ?totalTracks)
+       (ROUND(AVG(?duration)) AS ?avgDurationSec)
+WHERE {
+    ?album a mo:Album ;
+           mo:performedBy ?artist ;
+           mo:hasTrack ?track .
+    ?artist mo:stageName ?artistName .
+    ?track mo:durationSeconds ?duration .
+}
+GROUP BY ?artistName
+HAVING (COUNT(DISTINCT ?album) >= 2)
+ORDER BY DESC(?totalTracks) ?artistName

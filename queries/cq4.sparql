@@ -1,0 +1,39 @@
+# ==============================================================================
+# Competency Question 4 (CQ4) — SPARQL Query 2
+# ==============================================================================
+# Formalism: SPARQL
+# Why SPARQL fits: Multi-hop graph traversal joining contractual label links
+#                  (signedBy), band membership (isMemberOf), composition
+#                  credits (composedBy), album containment, and sorting by BPM.
+#
+# Natural Language Question:
+#   Which musical tracks were composed by an artist who is an official member
+#   of a band signed to EMI Records, and what are their parent album and BPM?
+#
+# How to Run:
+#   python queries/run_sparql.py   (or paste into Protégé SPARQL Query tab)
+#
+# Expected Result (5 rows ordered by tempoBPM):
+#   We Are the Champions | Freddie Mercury | Queen | News of the World          | 64
+#   Bohemian Rhapsody    | Freddie Mercury | Queen | A Night at the Opera       | 72
+#   Bohemian Rhapsody    | Freddie Mercury | Queen | Bohemian Rhapsody (Single) | 72
+#   Love of My Life      | Freddie Mercury | Queen | A Night at the Opera       | 78
+#   We Will Rock You     | Brian May       | Queen | News of the World          | 81
+# ==============================================================================
+
+PREFIX mo: <http://www.semanticweb.org/ontologies/2026/music-ontology#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+
+SELECT ?trackTitle ?composerName ?bandName ?releaseTitle ?tempo
+WHERE {
+    ?band mo:signedBy mo:EMIRecords ;
+          mo:stageName ?bandName .
+    ?composer mo:isMemberOf ?band ;
+              mo:stageName ?composerName .
+    ?track mo:composedBy ?composer ;
+           mo:title ?trackTitle ;
+           mo:isPartOf ?release ;
+           mo:tempoBPM ?tempo .
+    ?release mo:title ?releaseTitle .
+}
+ORDER BY ?tempo ?trackTitle

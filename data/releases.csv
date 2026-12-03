@@ -1,0 +1,30 @@
+id,assertedType,title,releaseDate,upcCode,trackCount,coverArtUri,performedBy,publishedBy,genres,closeTracks
+ANightAtTheOpera,Album,A Night at the Opera,1975-11-21,0072061620252,12,https://upload.wikimedia.org/wikipedia/en/4/4d/Queen_A_Night_At_The_Opera.png,Queen,EMIRecords,Rock;HardRock;GlamRock,false
+NewsOfTheWorld,Album,News of the World,1977-10-28,0072061620276,11,https://upload.wikimedia.org/wikipedia/en/e/ea/Queen_News_Of_The_World.png,Queen,EMIRecords,Rock;HardRock;GlamRock,false
+BohemianRhapsodySingle,Release,Bohemian Rhapsody (Single),1975-10-31,0072061620259,2,https://upload.wikimedia.org/wikipedia/en/9/9f/Bohemian_Rhapsody.png,Queen,EMIRecords,Rock,true
+FutureNostalgia,Album,Future Nostalgia,2020-03-27,0190295286101,11,https://upload.wikimedia.org/wikipedia/en/f/f5/Dua_Lipa_-_Future_Nostalgia_%28Official_Album_Cover%29.png,Dua_Lipa,WarnerRecords,Pop;Synthpop;Disco,false
+HoudiniSingle,Release,Houdini (Single),2023-11-09,5059460375321,1,https://upload.wikimedia.org/wikipedia/en/b/b3/Dua_Lipa_-_Houdini.png,Dua_Lipa,WarnerRecords,Synthpop;Pop,true
+LiveFromSpotifyLondonEP,EP,Live from Spotify London,2017-12-22,0190295719326,5,https://upload.wikimedia.org/wikipedia/en/e/e0/Dua_Lipa_Live_Spotify_EP.jpg,Dua_Lipa,WarnerRecords,Pop,false
+ARushOfBloodToTheHead,Album,A Rush of Blood to the Head,2002-08-26,0724354050424,11,https://upload.wikimedia.org/wikipedia/en/6/60/Coldplay_-_A_Rush_of_Blood_to_the_Head.jpg,Coldplay,ParlophoneRecords,AlternativeRock;PopRock;PostBritpop,false
+MusicOfTheSpheres,Album,Music of the Spheres,2021-10-15,0190296666988,12,https://upload.wikimedia.org/wikipedia/en/4/4e/Coldplay_-_Music_of_the_Spheres.png,Coldplay,ParlophoneRecords,PopRock;Synthpop,false
+YellowSingle,Release,Yellow (Single),2000-06-26,0724388878223,3,https://upload.wikimedia.org/wikipedia/en/f/f4/Coldplay_-_Yellow.png,Coldplay,ParlophoneRecords,AlternativeRock,true
+KaleidoscopeEP,Release,Kaleidoscope EP,2017-07-14,0190295826802,5,https://upload.wikimedia.org/wikipedia/en/b/bc/Coldplay_-_Kaleidoscope_EP.png,Coldplay,ParlophoneRecords,AlternativeRock;PopRock,true
+ThrillerAlbum,Release,Thriller,1982-11-30,0074643811224,9,https://upload.wikimedia.org/wikipedia/en/5/55/Michael_Jackson_-_Thriller.png,Michael_Jackson,EpicRecords,Pop;RAndB;Funk;Soul,true
+BillieJeanSingle,Release,Billie Jean (Single),1983-01-02,0074643811228,2,https://upload.wikimedia.org/wikipedia/en/8/87/Michael_Jackson_-_Billie_Jean.png,Michael_Jackson,EpicRecords,Pop;Funk,true
+Motomami,Album,Motomami,2022-03-18,0194399718428,16,https://upload.wikimedia.org/wikipedia/en/9/91/Rosal%C3%ADa_-_Motomami.png,Rosalía,ColumbiaRecords,Reggaeton;Experimental;Pop,false
+ElMalQuerer,Album,El Mal Querer,2018-11-02,0190758992023,11,https://upload.wikimedia.org/wikipedia/en/5/53/El_mal_querer_Rosalia.jpg,Rosalía,ColumbiaRecords,FlamencoNuevo;Pop,false
+DespechaSingle,Release,Despechá (Single),2022-07-28,0196589381622,1,https://upload.wikimedia.org/wikipedia/en/3/36/Rosal%C3%ADa_-_Despech%C3%A1.png,Rosalía,ColumbiaRecords,Mambo;UrbanLatin,true
+FuckingMoneyManEP,EP,Fucking Money Man,2019-07-03,0190759781329,2,https://upload.wikimedia.org/wikipedia/en/b/b2/Rosal%C3%ADa_-_Fucking_Money_Man.png,Rosalía,ColumbiaRecords,RumbaCatalana;Pop,false
+RandomAccessMemories,Album,Random Access Memories,2013-05-17,0888837168625,13,https://upload.wikimedia.org/wikipedia/en/a/a7/Random_Access_Memories.jpg,Daft_Punk,ColumbiaRecords,Electronic;Disco;Funk,false
+DiscoveryAlbum,Album,Discovery,2001-03-12,0724384960625,14,https://upload.wikimedia.org/wikipedia/en/2/27/Daft_Punk_-_Discovery.jpg,Daft_Punk,ColumbiaRecords,Electronic;FrenchHouse,false
+GetLuckySingle,Release,Get Lucky (Single),2013-04-19,0888837168629,1,https://upload.wikimedia.org/wikipedia/en/7/71/Get_Lucky.jpg,Daft_Punk,ColumbiaRecords,Disco;Funk,true
+DaftClubEP,EP,Daft Club,2003-12-01,0724359534523,14,https://upload.wikimedia.org/wikipedia/en/9/90/Daft_Club.jpg,Daft_Punk,ColumbiaRecords,Electronic,false
+TheMarshallMathersLP,Album,The Marshall Mathers LP,2000-05-23,0606949062927,18,https://upload.wikimedia.org/wikipedia/en/a/ae/The_Marshall_Mathers_LP.jpg,Eminem,AftermathEntertainment,HipHop;Rap,false
+TheEminemShow,Album,The Eminem Show,2002-05-26,044006924926,20,https://upload.wikimedia.org/wikipedia/en/3/35/The_Eminem_Show.jpg,Eminem,AftermathEntertainment,HipHop;Rap,false
+LoseYourselfSingle,Release,Lose Yourself (Single),2002-10-28,044006938923,1,https://upload.wikimedia.org/wikipedia/en/b/b3/Lose_Yourself.jpg,Eminem,AftermathEntertainment,HipHop,true
+Album1989,Album,1989,2014-10-27,0084393001354,13,https://upload.wikimedia.org/wikipedia/en/f/f6/Taylor_Swift_-_1989.png,Taylor_Swift,RepublicRecords,Pop;Synthpop,false
+MidnightsAlbum,Album,Midnights,2022-10-21,0602445790098,13,https://upload.wikimedia.org/wikipedia/en/9/9f/Midnights_-_Taylor_Swift.png,Taylor_Swift,RepublicRecords,Synthpop;Pop,false
+AntiHeroSingle,Release,Anti-Hero (Single),2022-10-24,0602448559098,1,https://upload.wikimedia.org/wikipedia/en/9/9f/Midnights_-_Taylor_Swift.png,Taylor_Swift,RepublicRecords,Synthpop,true
+Bad_Bunny_LOYAL_feat_Drake_and_Bad_Bunny_Remix_Single,Release,LOYAL (feat. Drake and Bad Bunny) [Remix],2020-02-07,054391937896,1,https://cdn-images.dzcdn.net/images/cover/556b85e3d9f7132ccd6df4209712fb8a/1000x1000-000000-80-0-0.jpg,Bad_Bunny,RimasEntertainment,UrbanLatin;Reggaeton,true
+Bad_Bunny_MIA_feat_Drake_Single,Release,MIA (feat. Drake),2018-10-11,054391947369,1,https://cdn-images.dzcdn.net/images/cover/9867d5112c6714c935a86b98b4dd288c/1000x1000-000000-80-0-0.jpg,Bad_Bunny,RimasEntertainment,UrbanLatin;Reggaeton,true
+Bad_Bunny_Amantes_de_una_Noche_Single,Release,Amantes de una Noche,2018-01-12,192562100653,1,https://cdn-images.dzcdn.net/images/cover/68c77b85876a1564a0addf80fa184a09/1000x1000-000000-80-0-0.jpg,Bad_Bunny,RimasEntertainment,UrbanLatin;LatinTrap,true

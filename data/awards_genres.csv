@@ -1,0 +1,45 @@
+id,type,name
+Rock,Genre,Rock
+HardRock,Genre,Hard Rock
+GlamRock,Genre,Glam Rock
+Pop,Genre,Pop
+Synthpop,Genre,Synthpop
+Disco,Genre,Disco
+NuDisco,Genre,Nu Disco
+AlternativeRock,Genre,Alternative Rock
+PopRock,Genre,Pop Rock
+PostBritpop,Genre,Post Britpop
+RAndB,Genre,R&B
+Funk,Genre,Funk
+Soul,Genre,Soul
+FlamencoNuevo,Genre,Flamenco Nuevo
+UrbanLatin,Genre,Urban Latin
+Reggaeton,Genre,Reggaeton
+LatinTrap,Genre,Latin Trap
+Experimental,Genre,Experimental
+Mambo,Genre,Mambo
+RumbaCatalana,Genre,Rumba Catalana
+Electronic,Genre,Electronic
+House,Genre,House
+FrenchHouse,Genre,French House
+HipHop,Genre,Hip Hop
+Rap,Genre,Rap
+CountryMusic,Genre,Country
+Folk,Genre,Folk
+GrammyAwardAlbumOfTheYear,Award,Grammy Award for Album of the Year
+GrammyAwardRecordOfTheYear,Award,Grammy Award for Record of the Year
+GrammyAwardSongOfTheYear,Award,Grammy Award for Song of the Year
+GrammyAwardBestPopVocalAlbum,Award,Grammy Award for Best Pop Vocal Album
+GrammyAwardBestRapAlbum,Award,Grammy Award for Best Rap Album
+GrammyAwardBestRapSong,Award,Grammy Award for Best Rap Song
+GrammyAwardBestDanceElectronicAlbum,Award,Grammy Award for Best Dance/Electronic Album
+GrammyAwardBestLatinRockOrAlternativeAlbum,Award,Grammy Award for Best Latin Rock or Alternative Album
+GrammyHallOfFame,Award,Grammy Hall of Fame
+GrammyLegendAward,Award,Grammy Legend Award
+BritAwardBritishFemaleSoloArtist,Award,Brit Award for British Female Solo Artist
+BritAwardBritishGroup,Award,Brit Award for British Group
+BritAwardForOutstandingContribution,Award,Brit Award for Outstanding Contribution to Music
+BritAwardGlobalIcon,Award,Brit Award Global Icon
+LatinGrammyAlbumOfTheYear,Award,Latin Grammy Award for Album of the Year
+AcademyAwardBestOriginalSong,Award,Academy Award for Best Original Song
+PolarMusicPrize,Award,Polar Music Prize

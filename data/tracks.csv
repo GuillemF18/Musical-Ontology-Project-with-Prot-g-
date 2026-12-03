@@ -1,0 +1,55 @@
+id,title,releaseIds,durationSeconds,tempoBPM,isrcCode,isExplicit,lyrics,performedBy,composedBy,producedBy,samples,isCoverOf,genres
+BohemianRhapsody,Bohemian Rhapsody,ANightAtTheOpera;BohemianRhapsodySingle,354,72,GBUM71029606,false,"Is this the real life? Is this just fantasy? Caught in a landslide, no escape from reality.",Queen,FreddieMercury,RoyThomasBaker,,,Rock;GlamRock
+LoveOfMyLife,Love of My Life,ANightAtTheOpera,219,78,GBUM71029609,false,"Love of my life, you've hurt me, you've broken my heart and now you leave me.",Queen,FreddieMercury,RoyThomasBaker,,,Rock
+WeWillRockYou,We Will Rock You,NewsOfTheWorld,122,81,GBUM71029614,false,"Buddy, you're a boy, make a big noise playing in the street, gonna be a big man someday.",Queen,BrianMay,Queen,,,Rock
+WeAreTheChampions,We Are the Champions,NewsOfTheWorld,179,64,GBUM71029615,false,"We are the champions, my friends, and we'll keep on fighting till the end.",Queen,FreddieMercury,Queen,,,Rock
+DontStartNow,Don't Start Now,FutureNostalgia,183,124,GBAHT1901137,false,"If you don't wanna see me dancing with somebody, don't show up, don't come out.",Dua_Lipa,Dua_Lipa,IanKirkpatrick,,,NuDisco;Pop
+Levitating,Levitating,FutureNostalgia,203,103,GBAHT1901299,false,"If you wanna run away with me, I know a galaxy and I can take you for a ride.",Dua_Lipa,Dua_Lipa,StuartPrice,,,Pop;Disco
+LoveAgain,Love Again,FutureNostalgia,258,116,GBAHT2000249,false,"I never thought that I would find a way out, I never thought I'd hear my heart beat so loud.",Dua_Lipa,Dua_Lipa,Koz,YourWoman,,Pop
+Houdini,Houdini,HoudiniSingle,185,117,GBAHT2301246,false,"Catch me or I go, Houdini.",Dua_Lipa,Dua_Lipa,DannyLHarle,,,Synthpop;Pop
+NewRulesLive,New Rules (Live from Spotify London),LiveFromSpotifyLondonEP,215,116,GBAHT1701004,false,"One: Don't pick up the phone, you know he's only callin' 'cause he's drunk and alone.",Dua_Lipa,Dua_Lipa,IanKirkpatrick,,,Pop
+TheScientist,The Scientist,ARushOfBloodToTheHead,309,146,GBAYE0200595,false,"Nobody said it was easy, it's such a shame for us to part.",Coldplay,ChrisMartin,KenNelson,,,AlternativeRock
+Clocks,Clocks,ARushOfBloodToTheHead,307,131,GBAYE0200594,false,"Lights go out and I can't be saved, tides that I tried to swim against.",Coldplay,ChrisMartin,KenNelson,,,AlternativeRock
+HigherPower,Higher Power,MusicOfTheSpheres,211,91,GBAYE2100657,false,"This boy is electric, this boy is dancing out of tune.",Coldplay,ChrisMartin,MaxMartin,,,PopRock;Synthpop
+Yellow,Yellow,YellowSingle,269,87,GBAYE0000492,false,"Look at the stars, look how they shine for you, and everything you do.",Coldplay,ChrisMartin,KenNelson,,,AlternativeRock
+AllICanThinkAboutIsYou,All I Can Think About Is You,KaleidoscopeEP,274,114,GBAYE1700398,false,"All I can think about is you.",Coldplay,ChrisMartin,RikSimpson,,,AlternativeRock
+MiraclesSomeoneSpecial,Miracles (Someone Special),KaleidoscopeEP,276,102,GBAYE1700401,false,"You could be someone special, you've got fire in your eyes.",Coldplay;BigSean,ChrisMartin,RikSimpson,,,PopRock
+ALIENS,A L I E N S,KaleidoscopeEP,282,124,GBAYE1700399,false,"Hovering like aliens, we were just aliens.",Coldplay,ChrisMartin,BrianEno,,,AlternativeRock
+SomethingJustLikeThisTokyoRemix,Something Just Like This (Tokyo Remix),KaleidoscopeEP,273,103,GBAYE1700402,false,"I want something just like this.",Coldplay,ChrisMartin,RikSimpson,,,PopRock
+Hypnotised,Hypnotised,KaleidoscopeEP,355,86,GBAYE1700161,false,"Oh I'm hypnotised, yeah I lift up to a permanent high.",Coldplay,ChrisMartin,RikSimpson,,,AlternativeRock
+WannaBeStartinSomethin,Wanna Be Startin' Somethin',ThrillerAlbum,363,122,USSM18200381,false,"I said you wanna be startin' somethin', you got to be startin' somethin'.",Michael_Jackson,Michael_Jackson,QuincyJones,,,Pop;Funk;Disco
+BabyBeMine,Baby Be Mine,ThrillerAlbum,260,110,USSM18200382,false,"Baby, be mine, and girl I'll give you all I got to give.",Michael_Jackson,RodTemperton,QuincyJones,,,Pop;RAndB
+TheGirlIsMine,The Girl Is Mine,ThrillerAlbum,222,105,USSM18200385,false,"The doggone girl is mine, I know she's mine.",Michael_Jackson;PaulMcCartney,Michael_Jackson,QuincyJones,,,Pop
+ThrillerTrack,Thriller,ThrillerAlbum,357,118,USSM18200384,false,"It's close to midnight and something evil's lurking in the dark.",Michael_Jackson,RodTemperton,QuincyJones,,,Pop;Funk
+BeatIt,Beat It,ThrillerAlbum,258,139,USSM18200387,false,"Just beat it, beat it, no one wants to be defeated.",Michael_Jackson,Michael_Jackson,QuincyJones,,,Rock;Pop
+BillieJean,Billie Jean,ThrillerAlbum;BillieJeanSingle,294,117,USSM18200386,false,"Billie Jean is not my lover, she's just a girl who claims that I am the one.",Michael_Jackson,Michael_Jackson,QuincyJones,,,Pop;Funk;RAndB
+HumanNature,Human Nature,ThrillerAlbum,246,93,USSM18200388,false,"Looking out across the nighttime, the city winks a sleepless eye.",Michael_Jackson,StevePorcaro,QuincyJones,,,Pop;RAndB
+PYT,P.Y.T. (Pretty Young Thing),ThrillerAlbum,239,127,USSM18200389,false,"I want to love you, P.Y.T., Pretty Young Thing.",Michael_Jackson,QuincyJones,QuincyJones,,,Funk;Pop
+TheLadyInMyLife,The Lady in My Life,ThrillerAlbum,300,78,USSM18200390,false,"There'll be no darkness tonight, Lady our love will shine.",Michael_Jackson,RodTemperton,QuincyJones,,,RAndB;Soul
+Saoko,Saoko,Motomami,137,100,USSM12200216,true,"Cuando el caballo entra a Troya, tú te confías y yo te la lío.",Rosalía,Rosalía,MichaelUzowuru,,,Reggaeton;Experimental
+Candy,Candy,Motomami,193,95,USSM12200217,false,"Vestida con Fendi, bailando Plan B.",Rosalía,Rosalía,ElGuincho,,,Pop
+Malamente,Malamente,ElMalQuerer,150,98,ES5151800078,false,"Ese cristalito roto yo sentí cómo crujía, antes de caer al suelo ya sabía que se rompía.",Rosalía,Rosalía,ElGuincho,,,FlamencoNuevo;Pop
+Despecha,Despechá,DespechaSingle,157,130,USSM12206894,false,"Ando despechá, alocá, bajé con un flow nuevo de caja.",Rosalía,Rosalía,ChrisJedi,,,Mambo;UrbanLatin
+Milionaria,Milionària,FuckingMoneyManEP,138,130,ES5151900118,false,"Que jo sé que he nascut per ser milionària.",Rosalía,Rosalía,ElGuincho,,,RumbaCatalana;Pop
+GetLucky,Get Lucky,RandomAccessMemories;GetLuckySingle,369,116,USSM11301648,false,"We've come too far to give up who we are, so let's raise the bar and our cups to the stars.",Daft_Punk;PharrellWilliams,ThomasBangalter,Daft_Punk,,,Disco;Funk
+InstantCrush,Instant Crush,RandomAccessMemories,337,110,USSM11301650,false,"I didn't want to be the one to forget, I thought of something so I have no regrets.",Daft_Punk,ThomasBangalter,Daft_Punk,,,Synthpop
+OneMoreTime,One More Time,DiscoveryAlbum,320,123,GBDUW0000053,false,"One more time, we're gonna celebrate, oh yeah, all right, don't stop the dancing.",Daft_Punk,ThomasBangalter,Daft_Punk,MoreSpellOnYou,,FrenchHouse;Electronic
+HarderBetterFasterStronger,"Harder, Better, Faster, Stronger",DiscoveryAlbum,224,123,GBDUW0100067,false,"Work it make it do it makes us harder better faster stronger.",Daft_Punk,ThomasBangalter,Daft_Punk,,,Electronic
+AerodynamicRemix,Aerodynamic (Slum Village Remix),DaftClubEP,217,98,GBDUW0300012,false,"Instrumental electronic track with hip hop beats.",Daft_Punk,ThomasBangalter,Daft_Punk,,,Electronic
+TheRealSlimShady,The Real Slim Shady,TheMarshallMathersLP,284,104,USIR10000305,true,"May I have your attention, please? Will the real Slim Shady please stand up?",Eminem,Eminem,DrDre,,,HipHop
+Stan,Stan,TheMarshallMathersLP,404,80,USIR10000307,true,"Dear Slim, I wrote you but still ain't callin'.",Eminem;Dido,Eminem,The45King,ThankYou,,HipHop
+SingForTheMoment,Sing for the Moment,TheEminemShow,340,82,USIR10211110,true,"These ideas are nightmares to white parents, whose worst fear is a child with dyed hair.",Eminem,Eminem,Eminem,DreamOnTrack,,HipHop
+WithoutMe,Without Me,TheEminemShow,290,112,USIR10211105,true,"Now this looks like a job for me, so everybody, just follow me.",Eminem,Eminem,Eminem,,,HipHop
+LoseYourself,Lose Yourself,LoseYourselfSingle,326,171,USIR10211833,true,"Look, if you had one shot or one opportunity to seize everything you ever wanted in one moment, would you capture it or just let it slip?",Eminem,Eminem,Eminem,,,HipHop
+BlankSpace,Blank Space,Album1989,231,96,USCJY1431102,false,"Got a long list of ex-lovers, they'll tell you I'm insane, 'cause you know I love the players, and you love the game.",Taylor_Swift,Taylor_Swift,MaxMartin,,,Synthpop;Pop
+ShakeItOff,Shake It Off,Album1989,219,160,USCJY1431106,false,"'Cause the players gonna play, play, play, play, play, and the haters gonna hate, hate, hate, hate, hate.",Taylor_Swift,Taylor_Swift,MaxMartin,,,Pop
+AntiHero,Anti-Hero,MidnightsAlbum;AntiHeroSingle,200,97,USUG12204928,false,"It's me, hi, I'm the problem, it's me. At tea time, everybody agrees.",Taylor_Swift,Taylor_Swift,JackAntonoff,,,Synthpop;Pop
+Bad_Bunny_LOYAL_feat_Drake_and_Bad_Bunny_Remix,LOYAL (feat. Drake and Bad Bunny) [Remix],Bad_Bunny_LOYAL_feat_Drake_and_Bad_Bunny_Remix_Single,281,120,USWB12000196,true,"Representative lyrics for LOYAL (feat. Drake and Bad Bunny) [Remix] by Bad Bunny.",Bad_Bunny,Bad_Bunny,Bad_Bunny,,,UrbanLatin;Reggaeton
+Bad_Bunny_MIA_feat_Drake,MIA (feat. Drake),Bad_Bunny_MIA_feat_Drake_Single,210,120,USWB11802236,true,"Representative lyrics for MIA (feat. Drake) by Bad Bunny.",Bad_Bunny,Bad_Bunny,Bad_Bunny,,,UrbanLatin;Reggaeton
+Bad_Bunny_Amantes_de_una_Noche,Amantes de una Noche,Bad_Bunny_Amantes_de_una_Noche_Single,225,120,USB271800102,false,"Representative lyrics for Amantes de una Noche by Bad Bunny.",Bad_Bunny,Bad_Bunny,Bad_Bunny,,,UrbanLatin;LatinTrap
+DreamOnTrack,Dream On,,267,80,USCO17300008,false,"Sing with me, sing for the years, sing for the laughter and sing for the tears.",Aerosmith,StevenTyler,Aerosmith,,,Rock
+MoreSpellOnYou,More Spell on You,,240,125,FRZ037900120,false,"I've got a spell on you, more spell on you.",EddieJohns,EddieJohns,EddieJohns,,,Disco
+YourWoman,Your Woman,,260,103,GBAYE9700010,false,"I could never be your woman.",WhiteTown,WhiteTown,WhiteTown,,,Electronic
+ThankYou,Thank You,,218,80,GBARL0000508,false,"My tea's gone cold I'm wondering why I got out of bed at all.",Dido,Dido,Dido,,,Pop
+ComeTogetherOriginal,Come Together,,259,83,GBAYE0601477,false,"Here come old flattop, he come grooving up slowly.",TheBeatles,JohnLennon,TheBeatles,,,Rock
+ComeTogetherCover,Come Together (Michael Jackson Cover),,242,85,USSM18800120,false,"Here come old flattop, he come groovin' up slowly.",Michael_Jackson,JohnLennon,Michael_Jackson,,ComeTogetherOriginal,Rock;Pop

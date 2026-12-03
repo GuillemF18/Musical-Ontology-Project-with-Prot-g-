@@ -1,0 +1,22 @@
+id,type,placeName,locatedIn,maximumCapacity
+UnitedKingdom,Country,United Kingdom,,
+Spain,Country,Spain,,
+France,Country,France,,
+UnitedStates,Country,United States,,
+London,City,London,UnitedKingdom,
+Barcelona,City,Barcelona,Spain,
+Madrid,City,Madrid,Spain,
+Paris,City,Paris,France,
+Indio,City,Indio,UnitedStates,
+Pilton,City,Pilton,UnitedKingdom,
+NewYorkCity,City,New York City,UnitedStates,
+LosAngeles,City,Los Angeles,UnitedStates,
+WembleyStadium,Venue,Wembley Stadium,London,90000
+TheO2Arena,Venue,The O2 Arena,London,20000
+EstadiOlimpicLluisCompanys,Venue,Estadi Olímpic Lluís Companys,Barcelona,55926
+PalauSantJordi,Venue,Palau Sant Jordi,Barcelona,17960
+ParcDelForum,Venue,Parc del Fòrum,Barcelona,65000
+SantiagoBernabeuStadium,Venue,Santiago Bernabéu Stadium,Madrid,81044
+AccorArenaBercy,Venue,Accor Arena Bercy,Paris,20300
+EmpirePoloClub,Venue,Empire Polo Club,Indio,125000
+WorthyFarmVenue,Venue,Worthy Farm,Pilton,210000

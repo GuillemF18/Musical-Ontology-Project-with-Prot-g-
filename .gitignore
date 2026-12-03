@@ -8,10 +8,12 @@ Protege-5.6.9-win/
 __pycache__/
 *.py[cod]
 
-# Course reference PDFs (kept locally)
+# Course reference PDFs & submission archive (kept locally)
 2026-10-08 Ontology Engineering.pdf
 2026-11-26 Recap Session.pdf
 Protege 5 New OWL Pizza Tutorial V3.2.pdf
+final_submission_guidelines.pdf
+*.zip
 
 # OS and temp files
 Thumbs.db

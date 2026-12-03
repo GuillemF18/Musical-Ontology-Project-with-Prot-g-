@@ -1,0 +1,23 @@
+id,type,label,startDate,endDate,ticketPrice,heldAt,belongsToTour
+TheMagicTour,Tour,The Magic Tour,1986-06-07T00:00:00Z,1986-08-09T23:59:59Z,,,
+FutureNostalgiaTour,Tour,Future Nostalgia Tour,2022-02-09T00:00:00Z,2022-11-28T23:59:59Z,,,
+MusicOfTheSpheresTour,Tour,Music of the Spheres World Tour,2022-03-18T00:00:00Z,2025-09-08T23:59:59Z,,,
+BadWorldTour,Tour,Bad World Tour,1987-09-12T00:00:00Z,1989-01-27T23:59:59Z,,,
+MotomamiWorldTour,Tour,Motomami World Tour,2022-07-06T00:00:00Z,2022-12-18T23:59:59Z,,,
+Alive2007Tour,Tour,Alive 2007 Tour,2007-06-10T00:00:00Z,2007-12-22T23:59:59Z,,,
+TheErasTour,Tour,The Eras Tour,2023-03-17T00:00:00Z,2024-12-08T23:59:59Z,,,
+LiveAidFestival,Festival,Live Aid 1985,1985-07-13T12:00:00Z,1985-07-13T23:59:59Z,,WembleyStadium,
+GlastonburyFestival,Festival,Glastonbury Festival 2024,2024-06-26T00:00:00Z,2024-06-30T23:59:59Z,,WorthyFarmVenue,
+PrimaveraSoundFestival,Festival,Primavera Sound Barcelona 2023,2023-05-31T00:00:00Z,2023-06-04T23:59:59Z,,ParcDelForum,
+CoachellaFestival,Festival,Coachella Valley Music and Arts Festival 2018,2018-04-13T00:00:00Z,2018-04-22T23:59:59Z,,EmpirePoloClub,
+QueenLiveAtWembley1986,LivePerformance,Queen Live at Wembley Stadium 1986,1986-07-12T19:30:00Z,1986-07-12T22:45:00Z,14.50,WembleyStadium,TheMagicTour
+LiveAid1985Concert,LivePerformance,Live Aid 1985 Queen Performance,1985-07-13T18:41:00Z,1985-07-13T19:05:00Z,25.00,WembleyStadium,
+DuaLipaFutureNostalgiaO2,LivePerformance,Dua Lipa Future Nostalgia Tour London,2022-05-02T20:00:00Z,2022-05-02T22:30:00Z,65.00,TheO2Arena,FutureNostalgiaTour
+DuaLipaGlastonbury2024,LivePerformance,Dua Lipa Headline Performance at Glastonbury 2024,2024-06-28T22:00:00Z,2024-06-28T23:45:00Z,355.00,WorthyFarmVenue,
+ColdplayBarcelona2023,LivePerformance,Coldplay Music of the Spheres Tour Barcelona,2023-05-24T21:15:00Z,2023-05-24T23:30:00Z,85.00,EstadiOlimpicLluisCompanys,MusicOfTheSpheresTour
+MichaelJacksonBadWembley1988,LivePerformance,Michael Jackson Bad World Tour at Wembley Stadium,1988-07-16T20:00:00Z,1988-07-16T22:30:00Z,16.50,WembleyStadium,BadWorldTour
+RosaliaMotomamiPalauSantJordi,LivePerformance,Rosalía Motomami World Tour Barcelona,2022-07-23T21:30:00Z,2022-07-23T23:45:00Z,52.00,PalauSantJordi,MotomamiWorldTour
+RosaliaPrimaveraSound2023,LivePerformance,Rosalía Headline at Primavera Sound Barcelona 2023,2023-06-03T02:00:00Z,2023-06-03T03:30:00Z,125.00,ParcDelForum,
+DaftPunkAlive2007Paris,LivePerformance,Daft Punk Alive 2007 at Bercy Paris,2007-06-14T21:00:00Z,2007-06-14T23:15:00Z,48.00,AccorArenaBercy,Alive2007Tour
+EminemCoachella2018,LivePerformance,Eminem Headlining Performance at Coachella 2018,2018-04-15T22:30:00Z,2018-04-16T00:15:00Z,429.00,EmpirePoloClub,
+TaylorSwiftErasTourMadrid2024,LivePerformance,Taylor Swift The Eras Tour Madrid,2024-05-29T20:00:00Z,2024-05-29T23:30:00Z,140.00,SantiagoBernabeuStadium,TheErasTour

@@ -1,0 +1,27 @@
+# ==============================================================================
+# Competency Question 1 (CQ1) — Description Logics (DL) Query
+# ==============================================================================
+# Formalism: DL Query (Protégé DL Query Tab, HermiT Reasoner ON)
+# Why DL fits: Evaluates automated OWL 2 classification over numeric data-range
+#              facets without asserting LongTrack or FastTrack manually.
+#
+# Natural Language Question:
+#   Which audio tracks are classified as extended high-tempo tracks
+#   (tempo >= 120 BPM AND duration >= 300 seconds)?
+#
+# How to Run:
+#   1. Open ontology/music_ontology.owl in Protégé 5.6+.
+#   2. Select Reasoner -> HermiT -> Start Reasoner.
+#   3. Open the DL Query tab, paste the Manchester syntax expression below,
+#      check "Instances", and click "Execute".
+#
+# Manchester Syntax Query:
+Track and (tempoBPM some xsd:integer[>= 120]) and (durationSeconds some xsd:integer[>= 300])
+#
+# Equivalent Defined-Class Form:
+#   FastTrack and LongTrack
+#
+# Expected Result (Inferred Instances — 3 tracks):
+#   - mo:LoseYourself            (durationSeconds: 326, tempoBPM: 171)
+#   - mo:OneMoreTime             (durationSeconds: 320, tempoBPM: 123)
+#   - mo:WannaBeStartinSomethin  (durationSeconds: 363, tempoBPM: 122)

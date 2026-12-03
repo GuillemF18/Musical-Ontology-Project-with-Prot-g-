@@ -1,0 +1,28 @@
+# ==============================================================================
+# Competency Question 2 (CQ2) — Description Logics (DL) Query
+# ==============================================================================
+# Formalism: DL Query (Protégé DL Query Tab, HermiT Reasoner ON)
+# Why DL fits: Evaluates nested relational property restrictions across
+#              LivePerformance -> Tour and LivePerformance -> Venue -> capacity.
+#
+# Natural Language Question:
+#   Which live concert performances form part of an organized concert tour
+#   AND take place at mega-capacity stadium venues (>= 50,000 spectators)?
+#
+# How to Run:
+#   1. Open ontology/music_ontology.owl in Protégé 5.6+.
+#   2. Select Reasoner -> HermiT -> Start Reasoner.
+#   3. Open the DL Query tab, paste the Manchester syntax expression below,
+#      check "Instances", and click "Execute".
+#
+# Manchester Syntax Query:
+LivePerformance and (belongsToTour some Tour) and (heldAt some (Venue and (maximumCapacity some xsd:integer[>= 50000])))
+#
+# Equivalent Defined-Class Form:
+#   TouringPerformance and (heldAt some MegaVenue)
+#
+# Expected Result (Inferred Instances — 4 concerts):
+#   - mo:QueenLiveAtWembley1986       (WembleyStadium, 90,000; TheMagicTour)
+#   - mo:MichaelJacksonBadWembley1988 (WembleyStadium, 90,000; BadWorldTour)
+#   - mo:ColdplayBarcelona2023        (EstadiOlimpicLluisCompanys, 55,926; MusicOfTheSpheresTour)
+#   - mo:TaylorSwiftErasTourMadrid2024(SantiagoBernabeuStadium, 81,044; TheErasTour)
