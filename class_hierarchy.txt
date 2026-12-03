@@ -1,0 +1,55 @@
+================================================================================
+MUSIC ONTOLOGY CLASS TAXONOMY & DEFINED CLASSES (OWL 2 DL)
+================================================================================
+
+1. ASSERTED TAXONOMY (IS-A HIERARCHY):
+owl:Thing
+├── Agent [DisjointUnionOf: SoloArtist, Organization]
+│   ├── SoloArtist
+│   └── Organization
+│       ├── MusicGroup (Defined: hasMember min 2 SoloArtist)
+│       └── RecordLabel
+│
+├── MusicalWork
+│   ├── Release [DisjointUnionOf: Album, EP, Single]
+│   │   ├── Album (Defined: hasTrack min 7 Track)
+│   │   ├── EP (Defined: hasTrack min 4 Track and max 6 Track)
+│   │   └── Single (Defined: hasTrack max 3 Track)
+│   └── Track
+│
+├── MusicEvent
+│   ├── LivePerformance
+│   ├── Tour
+│   └── Festival
+│
+├── Place
+│   ├── Venue
+│   └── Location
+│       ├── Country
+│       └── City
+│
+├── Genre
+│
+└── Award
+
+2. DEFINED CLASSES BY LOGICAL CONSTRUCT (W3C OWL 2 VARIETY):
+────────────────────────────────────────────────────────────────────────────────
+Construct Type       | Defined Class        | EquivalentTo Formal Expression
+────────────────────────────────────────────────────────────────────────────────
+Cardinality (min)    | MusicGroup           | Organization and (hasMember min 2 SoloArtist)
+Cardinality (min)    | Album                | Release and (hasTrack min 7 Track)
+Cardinality (range)  | EP                   | Release and (hasTrack min 4 Track) and (hasTrack max 6 Track)
+Cardinality (max)    | Single               | Release and (hasTrack max 3 Track)
+Cardinality (min)    | CollaborativeTrack   | Track and (performedBy min 2 Agent)
+Value (hasValue)     | ExplicitTrack        | Track and (isExplicit value true)
+Data Range (>=)      | LongTrack            | Track and (durationSeconds >= 300)
+Data Range (>=)      | FastTrack            | Track and (tempoBPM >= 120)
+Data Range (>=)      | MegaVenue            | Venue and (maximumCapacity >= 50000)
+Existential (some)   | SampledTrack         | Track and (samples some Track)
+Existential (some)   | CoverTrack           | Track and (isCoverOf some Track)
+Existential (some)   | AwardWinningArtist   | Agent and (awardedWith some Award)
+Nested Expression    | TouringPerformance   | LivePerformance and (belongsToTour some Tour)
+Nested + Value       | SpanishVenue         | Venue and (locatedIn some (City and locatedIn value Spain))
+Nominals (oneOf)     | GrammyAward          | Award and {GrammyAwardForAlbumOfTheYear, ...}
+Universal + Not      | CleanRelease         | Release and (hasTrack only (not ExplicitTrack))
+================================================================================
