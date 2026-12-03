@@ -77,19 +77,20 @@ def generate_reasoning_diagram(out_png):
     fig.patch.set_facecolor("#FFFFFF")
 
     ax.text(50, 96, "Asserted vs. Reasoner-Inferred Classification Architecture (HermiT)",
-            ha="center", va="top", fontsize=12, fontweight="bold", color="#0F172A")
+            ha="center", va="top", fontsize=12, fontweight="bold", color="#000000")
     ax.text(50, 91, "How OWL 2 Defined Classes, AllDifferent, and Closure Axioms Drive Automated Classification",
-            ha="center", va="top", fontsize=8.5, color="#475569")
+            ha="center", va="top", fontsize=8.5, color="#333333")
 
-    def box(x, y, w, h, title, lines, bg, edge, title_color):
-        rect = FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.6,rounding_size=1.2",
-                              facecolor=bg, edgecolor=edge, linewidth=1.2)
+    def box(x, y, w, h, title, lines):
+        rect = FancyBboxPatch((x, y), w, h, boxstyle="square,pad=0.4",
+                              facecolor="#FFFFFF", edgecolor="#000000", linewidth=1.0)
         ax.add_patch(rect)
-        ax.text(x + w / 2, y + h - 2.8, title, ha="center", va="top",
-                fontsize=8.5, fontweight="bold", color=title_color)
+        ax.plot([x - 0.4, x + w + 0.4], [y + h - 6.0, y + h - 6.0], color="#000000", linewidth=0.7)
+        ax.text(x + w / 2, y + h - 2.3, title, ha="center", va="top",
+                fontsize=8.5, fontweight="bold", color="#000000")
         body = "\n".join(lines)
-        ax.text(x + 1.8, y + h - 7.5, body, ha="left", va="top",
-                fontsize=7.2, color="#1E293B", linespacing=1.35)
+        ax.text(x + 1.5, y + h - 7.8, body, ha="left", va="top",
+                fontsize=7.2, color="#000000", linespacing=1.35)
 
     # Left column: Asserted Input
     box(2, 10, 29, 75, "Asserted Individuals & Facts",
@@ -110,8 +111,7 @@ def generate_reasoning_diagram(out_png):
             "  + cap 81,044 | in Madrid -> Spain",
             "• ColdplayBarcelona2023",
             "  + belongsToTour MusicOfTheSpheres"
-        ],
-        "#F8FAFC", "#64748B", "#0F172A")
+        ])
 
     # Middle column: OWL 2 Axioms
     box(35.5, 10, 29, 75, "OWL 2 DL Reasoner Axioms",
@@ -132,11 +132,10 @@ def generate_reasoning_diagram(out_png):
             "  GrammyAward, SampledTrack,",
             "  CoverTrack, TouringPerformance,",
             "  AwardWinningArtist"
-        ],
-        "#EFF6FF", "#3B82F6", "#1D4ED8")
+        ])
 
     # Right column: Inferred Results
-    box(69, 10, 29, 75, "Inferred Classifications (0 Red)",
+    box(69, 10, 29, 75, "Inferred Classifications (0 Unsat)",
         [
             "• Daft_Punk -> MusicGroup",
             "• ThrillerAlbum -> Album + CleanRelease",
@@ -154,32 +153,33 @@ def generate_reasoning_diagram(out_png):
             "  -> TouringPerformance",
             "• Grammy Awards -> GrammyAward",
             "• Ontology Consistent: YES (0 unsat)"
-        ],
-        "#ECFDF5", "#10B981", "#047857")
+        ])
 
     # Arrows
-    arrow_kw = dict(arrowstyle="-|>", color="#475569", lw=1.6, mutation_scale=13)
-    ax.annotate("", xy=(35.0, 48), xytext=(31.5, 48), arrowprops=arrow_kw)
-    ax.annotate("", xy=(68.5, 48), xytext=(65.0, 48), arrowprops=arrow_kw)
+    arrow_kw = dict(arrowstyle="-|>", color="#000000", lw=1.4, mutation_scale=12)
+    ax.annotate("", xy=(34.8, 48), xytext=(31.6, 48), arrowprops=arrow_kw)
+    ax.annotate("", xy=(68.3, 48), xytext=(65.1, 48), arrowprops=arrow_kw)
 
     plt.tight_layout(pad=0.3)
     plt.savefig(out_png, dpi=220)
     plt.close(fig)
 
 
-def make_table(data, col_widths, header_bg="#1E293B"):
+def make_table(data, col_widths):
     t = Table(data, colWidths=col_widths, repeatRows=1)
     t.setStyle(TableStyle([
-        ("BACKGROUND", (0, 0), (-1, 0), colors.HexColor(header_bg)),
-        ("TEXTCOLOR", (0, 0), (-1, 0), colors.white),
+        ("TEXTCOLOR", (0, 0), (-1, -1), colors.black),
         ("FONTNAME", (0, 0), (-1, 0), "Helvetica-Bold"),
-        ("FONTSIZE", (0, 0), (-1, 0), 8.2),
+        ("FONTSIZE", (0, 0), (-1, 0), 8.3),
         ("ALIGN", (0, 0), (-1, 0), "LEFT"),
         ("VALIGN", (0, 0), (-1, -1), "TOP"),
         ("FONTNAME", (0, 1), (-1, -1), "Helvetica"),
         ("FONTSIZE", (0, 1), (-1, -1), 7.8),
-        ("ROWBACKGROUNDS", (0, 1), (-1, -1), [colors.white, colors.HexColor("#F8FAFC")]),
-        ("GRID", (0, 0), (-1, -1), 0.4, colors.HexColor("#CBD5E1")),
+        ("LINEABOVE", (0, 0), (-1, 0), 1.1, colors.black),
+        ("LINEBELOW", (0, 0), (-1, 0), 0.9, colors.black),
+        ("LINEBELOW", (0, -1), (-1, -1), 1.1, colors.black),
+        ("INNERGRID", (0, 0), (-1, -1), 0.35, colors.HexColor("#888888")),
+        ("BOX", (0, 0), (-1, -1), 0.8, colors.black),
         ("TOPPADDING", (0, 0), (-1, -1), 4),
         ("BOTTOMPADDING", (0, 0), (-1, -1), 4),
         ("LEFTPADDING", (0, 0), (-1, -1), 5),
@@ -212,21 +212,21 @@ def build_report():
 
     styles = getSampleStyleSheet()
     s_title = ParagraphStyle("TitleCustom", parent=styles["Title"], fontName="Helvetica-Bold",
-                             fontSize=15.5, leading=19, alignment=TA_CENTER, textColor=colors.HexColor("#0F172A"), spaceAfter=4)
+                             fontSize=15.5, leading=19, alignment=TA_CENTER, textColor=colors.black, spaceAfter=4)
     s_sub = ParagraphStyle("SubCustom", parent=styles["Normal"], fontName="Helvetica",
-                           fontSize=9.5, leading=12.5, alignment=TA_CENTER, textColor=colors.HexColor("#475569"), spaceAfter=8)
+                           fontSize=9.5, leading=12.5, alignment=TA_CENTER, textColor=colors.black, spaceAfter=8)
     s_h1 = ParagraphStyle("H1Custom", parent=styles["Heading1"], fontName="Helvetica-Bold",
-                          fontSize=11.5, leading=14, textColor=colors.HexColor("#1E3A8A"), spaceBefore=10, spaceAfter=4)
+                          fontSize=11.5, leading=14, textColor=colors.black, spaceBefore=10, spaceAfter=4)
     s_h2 = ParagraphStyle("H2Custom", parent=styles["Heading2"], fontName="Helvetica-Bold",
-                          fontSize=9.8, leading=12.5, textColor=colors.HexColor("#0F172A"), spaceBefore=6, spaceAfter=3)
+                          fontSize=9.8, leading=12.5, textColor=colors.black, spaceBefore=6, spaceAfter=3)
     s_body = ParagraphStyle("BodyCustom", parent=styles["Normal"], fontName="Helvetica",
-                            fontSize=8.8, leading=12, alignment=TA_JUSTIFY, textColor=colors.HexColor("#1E293B"), spaceAfter=4)
+                            fontSize=8.8, leading=12, alignment=TA_JUSTIFY, textColor=colors.black, spaceAfter=4)
     s_th = ParagraphStyle("ThCustom", parent=styles["Normal"], fontName="Helvetica-Bold",
-                          fontSize=8.4, leading=11, alignment=TA_LEFT, textColor=colors.white)
+                          fontSize=8.4, leading=11, alignment=TA_LEFT, textColor=colors.black)
     s_bullet = ParagraphStyle("BulletCustom", parent=s_body, leftIndent=12, bulletIndent=4, spaceAfter=2.5)
     s_code = ParagraphStyle("CodeCustom", parent=styles["Normal"], fontName="Courier",
-                            fontSize=7.4, leading=9.8, backColor=colors.HexColor("#F1F5F9"),
-                            textColor=colors.HexColor("#0F172A"), leftIndent=6, rightIndent=6, spaceBefore=2, spaceAfter=4)
+                            fontSize=7.4, leading=9.8,
+                            textColor=colors.black, leftIndent=6, rightIndent=6, spaceBefore=2, spaceAfter=4)
 
     P = Paragraph
     story = []
@@ -236,7 +236,7 @@ def build_report():
     story.append(P("Knowledge Representation · Bachelor's Degree in Artificial Intelligence · UAB · 2026–27<br/>"
                    "<b>Team Members:</b> Marc Font Hostalet (NIU: 1791942) &amp; Guillem Fernández Romans (NIU: 1794663)<br/>"
                    "Submission Date: December 2026", s_sub))
-    story.append(HRFlowable(width="100%", thickness=1, color=colors.HexColor("#CBD5E1"), spaceAfter=8))
+    story.append(HRFlowable(width="100%", thickness=1, color=colors.black, spaceAfter=8))
 
     # 1. Domain & Dataset
     story.append(P("1. Domain and Dataset", s_h1))
@@ -247,12 +247,12 @@ def build_report():
         s_body
     ))
     ds_table = [
-        [P("Field", s_th), P("Specification", s_th)],
+        [P("<b>Field</b>", s_th), P("<b>Specification</b>", s_th)],
         [P("Dataset Title", s_body), P("Music Knowledge Representation Multi-Source Dataset (Curated Cross-Genre Music Corpus)", s_body)],
         [P("Publishers &amp; Open Repositories", s_body), P(
-            "1. <b>Wikidata (Linked Open Data)</b> — Wikimedia Foundation (<font color='#2563EB'>https://query.wikidata.org/</font>)<br/>"
-            "2. <b>Deezer Public Music API</b> — Deezer SA (<font color='#2563EB'>https://api.deezer.com/</font>)<br/>"
-            "3. <b>MusicBrainz Open Music Encyclopedia</b> — MetaBrainz Foundation (<font color='#2563EB'>https://musicbrainz.org/</font>)", s_body)],
+            "1. <b>Wikidata (Linked Open Data)</b> — Wikimedia Foundation (https://query.wikidata.org/)<br/>"
+            "2. <b>Deezer Public Music API</b> — Deezer SA (https://api.deezer.com/)<br/>"
+            "3. <b>MusicBrainz Open Music Encyclopedia</b> — MetaBrainz Foundation (https://musicbrainz.org/)", s_body)],
         [P("Download / Harvest Date", s_body), P("October 22, 2026 (verified and expanded into normalized CSV fragments on December 3, 2026)", s_body)],
         [P("Dataset Total vs. Loaded Fragment", s_body), P(
             "Full open-data discography pool for the 9 target artists exceeds <b>~4,800 tracks and ~350 releases</b>. "
@@ -277,7 +277,7 @@ def build_report():
                    "or circular pseudo-definitions exist. The 16 defined classes (<i>owl:equivalentClass</i>) cover every construct in the guidelines:", s_body))
 
     def_table = [
-        [P("Construct", s_th), P("Defined Class", s_th), P("Formal EquivalentTo Definition (Manchester Syntax)", s_th)],
+        [P("<b>Construct</b>", s_th), P("<b>Defined Class</b>", s_th), P("<b>Formal EquivalentTo Definition (Manchester Syntax)</b>", s_th)],
         [P("Cardinality (min)", s_body), P("MusicGroup", s_body), P("Organization and (hasMember min 2 SoloArtist)", s_body)],
         [P("Cardinality (min/range/max)", s_body), P("Album / EP / Single", s_body), P("Release and (hasTrack min 7 / 4..6 / max 3 Track)", s_body)],
         [P("Cardinality (min)", s_body), P("CollaborativeTrack", s_body), P("Track and (performedBy min 2 Agent)", s_body)],
@@ -305,7 +305,7 @@ def build_report():
     # 3. Metrics
     story.append(P("3. Ontology Metrics", s_h1))
     m_table = [
-        [P("Metric", s_th), P("Value", s_th), P("Metric", s_th), P("Value", s_th)],
+        [P("<b>Metric</b>", s_th), P("<b>Value</b>", s_th), P("<b>Metric</b>", s_th), P("<b>Value</b>", s_th)],
         [P("Schema Triples (music_schema.owl)", s_body), P(f"{metrics['schema_triples']:,}", s_body),
          P("Populated Triples (music_ontology.owl)", s_body), P(f"{metrics['total_triples']:,}", s_body)],
         [P("Total Classes (Defined / Primitive)", s_body), P(f"{metrics['classes']} ({metrics['defined_classes']} / {metrics['primitive_classes']})", s_body),
@@ -340,7 +340,7 @@ def build_report():
     # 5. Competency Questions Results
     story.append(P("5. Results of the Six Competency Questions (CQ1–CQ6)", s_h1))
     cq_table = [
-        [P("ID &amp; Formalism", s_th), P("Question &amp; Query / Script", s_th), P("Verified Result (Non-Empty)", s_th)],
+        [P("<b>ID &amp; Formalism</b>", s_th), P("<b>Question &amp; Query / Script</b>", s_th), P("<b>Verified Result (Non-Empty)</b>", s_th)],
         [P("<b>CQ1</b><br/>DL Query<br/>(cq1.txt)", s_body),
          P("Extended high-tempo tracks (≥120 BPM, ≥300s):<br/><i>Track and (tempoBPM some xsd:integer[>= 120]) and (durationSeconds some xsd:integer[>= 300])</i>", s_body),
          P("3 inferred tracks: <b>LoseYourself</b> (326s, 171 BPM), <b>OneMoreTime</b> (320s, 123 BPM), <b>WannaBeStartinSomethin</b> (363s, 122 BPM).", s_body)],
@@ -383,7 +383,7 @@ def build_report():
     # 7. Contributions
     story.append(P("7. Team Contributions", s_h1))
     contrib_table = [
-        [P("Team Member", s_th), P("Primary Responsibilities &amp; Contributions", s_th)],
+        [P("<b>Team Member</b>", s_th), P("<b>Primary Responsibilities &amp; Contributions</b>", s_th)],
         [P("Marc Font Hostalet<br/>(NIU: 1791942)", s_body),
          P("Domain scoping, competency question formulation (Entrega 1 &amp; final CQ1–CQ4), class taxonomy &amp; disjointness design, open-data API harvesting (Wikidata/Deezer), and SPARQL verification.", s_body)],
         [P("Guillem Fernández Romans<br/>(NIU: 1794663)", s_body),
