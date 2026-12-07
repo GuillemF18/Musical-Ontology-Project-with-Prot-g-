@@ -21,7 +21,9 @@ Track and (tempoBPM some xsd:integer[>= 120]) and (durationSeconds some xsd:inte
 # Equivalent Defined-Class Form:
 #   FastTrack and LongTrack
 #
-# Expected Result (Inferred Instances — 3 tracks):
+# Expected Result (Inferred Instances — 5 tracks):
+#   - mo:Clocks                  (durationSeconds: 307, tempoBPM: 131)
 #   - mo:LoseYourself            (durationSeconds: 326, tempoBPM: 171)
 #   - mo:OneMoreTime             (durationSeconds: 320, tempoBPM: 123)
+#   - mo:TheScientist            (durationSeconds: 309, tempoBPM: 146)
 #   - mo:WannaBeStartinSomethin  (durationSeconds: 363, tempoBPM: 122)
