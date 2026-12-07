@@ -1,1229 +1,1068 @@
-<?xml version="1.0" encoding="utf-8"?>
-<rdf:RDF
-   xmlns:mo="http://www.semanticweb.org/ontologies/2026/music-ontology#"
-   xmlns:owl="http://www.w3.org/2002/07/owl#"
-   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
-   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
-   xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
->
-  <rdf:Description rdf:nodeID="Na3d23e97d783401b83f65d8904652987">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Nb40a26951abb47668739876c18199dbd"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">MusicalWork</rdfs:label>
-    <rdfs:comment xml:lang="en">An intellectual, artistic, or acoustic musical creation.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#producedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">produced by</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a musical work (track or release) to its record producer agent.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#producesWork"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7228ff22ca9b4939b3e8c4032537adc3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:unionOf rdf:nodeID="N2e59dca309d445928615e2b47c331e13"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#publishedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">published by</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a commercial musical release to the record label that published it.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#RecordLabel"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#publishes"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#signedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">signed by</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an agent (artist or band) to the record label company under contract.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#RecordLabel"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#signsAgent"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb1e1b22e75084e6e843daa38fdf5e35e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdf:rest rdf:nodeID="N22dedc07bc3f4df68b121be15b63d6ea"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#isPartOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">is part of</rdfs:label>
-    <rdfs:comment xml:lang="en">Meronymic relation linking an individual audio track to its parent release.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Place">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Place</rdfs:label>
-    <rdfs:comment xml:lang="en">A physical or administrative geographic space.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicGroup">
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#RecordLabel"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">MusicGroup</rdfs:label>
-    <rdfs:comment xml:lang="en">An organization representing a musical band composed of 2 or more solo artists.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Organization"/>
-    <owl:equivalentClass rdf:nodeID="Ne36e4f9dbb3a4960b70b616193255ff3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nba06f66a0f5b4f3dadaa5bb01839344f">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N6e91242a5d6e4b55b2ef8bb77e2e3e00"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Genre">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Genre</rdfs:label>
-    <rdfs:comment xml:lang="en">A conventional category identifying pieces of music as belonging to a shared aesthetic tradition.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#heldAt">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">held at</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a live music event to the performance venue where it takes place.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hostsEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#publishes">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">publishes</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a record label to a musical release it commercially publishes.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#RecordLabel"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#publishedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#FastTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">FastTrack</rdfs:label>
-    <rdfs:comment xml:lang="en">An up-tempo musical track with 120 or more beats per minute.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:equivalentClass rdf:nodeID="Nba06f66a0f5b4f3dadaa5bb01839344f"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#AllDisjoint_MusicEvents">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="N9d266b2f9bb6448aa315c145b406970c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb3861339939a42a299e96166a103dbe8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestRapSong"/>
-    <rdf:rest rdf:nodeID="Nc2601a6ca4204882973953449eda9e65"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Location">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Location</rdfs:label>
-    <rdfs:comment xml:lang="en">An administrative territorial entity.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Place"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Venue</rdfs:label>
-    <rdfs:comment xml:lang="en">An architectural structure, arena, stadium, concert hall, or outdoor space hosting live events.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Place"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Location"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7ffb05b4df7642ccb5abdfc99e784119">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasMember"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#isExplicit">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">isExplicit</rdfs:label>
-    <rdfs:comment xml:lang="en">Boolean flag denoting explicit parental advisory content.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#trackCount">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">trackCount</rdfs:label>
-    <rdfs:comment xml:lang="en">Total number of audio tracks packaged in the release.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Organization">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Organization</rdfs:label>
-    <rdfs:comment xml:lang="en">A formal social collective or legal corporation in the music industry.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#title">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">title</rdfs:label>
-    <rdfs:comment xml:lang="en">Official title of an audio track or musical release.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9a4f16f55d864d18b417fef87d1f4ef7">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Genre"/>
-    <rdf:rest rdf:nodeID="Nd2005b381655459d94040141ef74b132"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#samples">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">samples</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a track to another audio track whose elements, riffs, or vocals it samples.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#isSampledBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestRapSong">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Best Rap Song</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Rap Song</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#LatinGrammyAlbumOfTheYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Latin Grammy Award for Album of the Year</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Latin Grammy Award for Album of the Year</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#CollaborativeTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">CollaborativeTrack</rdfs:label>
-    <rdfs:comment xml:lang="en">An audio track performed jointly by two or more artists.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:equivalentClass rdf:nodeID="Nb094220e9307418bb6962df1e159316a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7723b852b8104ce2ac422dd8365e42b8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdf:rest rdf:nodeID="N7a2be3218efa425080f1d7401630c855"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#tempoBPM">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">tempoBPM</rdfs:label>
-    <rdfs:comment xml:lang="en">Musical tempo measured in Beats Per Minute (BPM).</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#upcCode">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">upcCode</rdfs:label>
-    <rdfs:comment xml:lang="en">Universal Product Code / EAN commercial barcode.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardAlbumOfTheYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Album of the Year</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Album of the Year</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#collaboratesWith">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">collaborates with</rdfs:label>
-    <rdfs:comment xml:lang="en">Symmetric relationship representing mutual musical collaboration between agents.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#composesWork">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">composes work</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a composer agent to an audio track composed.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#composedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#SpanishVenue">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">SpanishVenue</rdfs:label>
-    <rdfs:comment xml:lang="en">A performance venue situated in a city located within Spain.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <owl:equivalentClass rdf:nodeID="Na148f5df737c4ad5b02f53bf91f8e426"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#performedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">performed by</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a musical work to the performing artist or band.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#performsWork"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#hasPerformance">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">has performance</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a concert tour to an individual live concert performance.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Tour"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#belongsToTour"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N132d21485d454424b0268971668f9dad">
-    <rdf:first rdf:nodeID="Nc12f6dc8ce9a49aab91a31d2e33c65c3"/>
-    <rdf:rest rdf:nodeID="Nd91c3577e2e94ff1b62e7f5fa8da31c6"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Tour">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Tour</rdfs:label>
-    <rdfs:comment xml:lang="en">A planned sequence of live performances across multiple venues by an artist or group.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#LongTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">LongTrack</rdfs:label>
-    <rdfs:comment xml:lang="en">An audio track with a duration of 300 seconds (5 minutes) or longer.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:equivalentClass rdf:nodeID="Nba0723d649fd48b9b6b7371ffc68bc95"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8df5afdbee2f4290a757b9cf00e0e21b">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    <owl:withRestrictions rdf:nodeID="N592c7c9ce9674b58a39ae4bf69d363fa"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#instagramUri">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">instagramUri</rdfs:label>
-    <rdfs:comment xml:lang="en">Official Instagram social profile URL string.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#CoverTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">CoverTrack</rdfs:label>
-    <rdfs:comment xml:lang="en">A musical track recorded as a cover version of an existing song.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:equivalentClass rdf:nodeID="N0f4603cde16345c19b971eccef9de3be"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N85bb77995f754439acddf2b87f024cc9">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdf:rest rdf:nodeID="N5901a35c8b7f47499829cb2c7eafb3f7"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#birthDate">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">birthDate</rdfs:label>
-    <rdfs:comment xml:lang="en">Date of birth for an individual human musician.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#AllDisjoint_TopLevel">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="Nbf740682fdc345089fa48c69e0c3f47a"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#hasCover">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">has cover</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an original track to a recorded cover version.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#isCoverOf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#isSampledBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">is sampled by</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an original audio track to a later track that samples it.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#samples"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestLatinRockOrAlternativeAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Best Latin Rock or Alternative Album</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Latin Rock or Alternative Album</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc33fb697beb940c7a360f0ce8f242f3b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Album"/>
-    <rdf:rest rdf:nodeID="N1c43ae3c1a47421eb83ec7947dec8a17"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#performsWork">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">performs work</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a musical performing artist or band to a musical work performed.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#performedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#lyrics">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">lyrics</rdfs:label>
-    <rdfs:comment xml:lang="en">Lyrical text or representative snippet.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#hostsEvent">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">hosts event</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a venue to a music event hosted.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#heldAt"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#ExplicitTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">ExplicitTrack</rdfs:label>
-    <rdfs:comment xml:lang="en">An individual audio track carrying explicit lyrics advisory content.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:equivalentClass rdf:nodeID="N6d88687f6518412692c666abb634a69e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#hasMember">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">has member</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a music group or band to its constituent individual solo artists.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicGroup"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#isMemberOf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#endDate">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">endDate</rdfs:label>
-    <rdfs:comment xml:lang="en">Ending date-time timestamp of an event or tour.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0f4603cde16345c19b971eccef9de3be">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Na9d460ea65f14e879a68ad67fecd5ff6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N4fae1babc734463cba5afc696154006b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Tour"/>
-    <rdf:rest rdf:nodeID="Nd469117059d447a4926ef8f9907ab456"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#placeName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">placeName</rdfs:label>
-    <rdfs:comment xml:lang="en">Official geographic or architectural name of a place.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Place"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#isrcCode">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">isrcCode</rdfs:label>
-    <rdfs:comment xml:lang="en">International Standard Recording Code (ISRC).</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Award">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Award</rdfs:label>
-    <rdfs:comment xml:lang="en">A formal distinction, accolade, or recognition conferred upon an artist or musical work.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#EP">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">EP</rdfs:label>
-    <rdfs:comment xml:lang="en">An Extended Play release packaging between 4 and 6 audio tracks.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <owl:equivalentClass rdf:nodeID="Ne17c31a92e3c498da752a75e020e935e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#locatedIn">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
-    <rdfs:label xml:lang="en">located in</rdfs:label>
-    <rdfs:comment xml:lang="en">Transitive geographic containment relation (Venue -&gt; City -&gt; Country =&gt; Venue locatedIn Country).</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Place"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Location"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#MegaVenue">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">MegaVenue</rdfs:label>
-    <rdfs:comment xml:lang="en">A major stadium or festival arena with spectator capacity of at least 50,000.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <owl:equivalentClass rdf:nodeID="N34df6d48a8b24ec6bf4ad32dd74c4565"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5fafdc267ad14e48a8408af3404537bf">
-    <rdf:first rdf:nodeID="N63d437aebec341c6ae50897aa4308f17"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#composedBy">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">composed by</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an audio track to the songwriter or composer agent who wrote it.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#composesWork"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#monthlyListeners">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">monthlyListeners</rdfs:label>
-    <rdfs:comment xml:lang="en">Aggregate monthly public listeners or fan followers.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nacdecccd377140f98ac66458a5bf6a04">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Album"/>
-    <rdf:rest rdf:nodeID="Nc5104f5033154fab993274c8f95a6c2d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N49e3da07da0d4b6db6ad18fab48c0415">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Neb736cdc725c4bfca508f01e007f3b55"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#awardedWith">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">awarded with</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an agent, track, or release to an industry award, distinction, or accolade won.</rdfs:comment>
-    <rdfs:domain rdf:nodeID="N7228ff22ca9b4939b3e8c4032537adc3"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#conferredTo"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#maximumCapacity">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">maximumCapacity</rdfs:label>
-    <rdfs:comment xml:lang="en">Maximum seating or spectator capacity of a venue.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">LivePerformance</rdfs:label>
-    <rdfs:comment xml:lang="en">An individual concert, gig, or live stage performance.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#releaseDate">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">releaseDate</rdfs:label>
-    <rdfs:comment xml:lang="en">Official international commercial release date.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#producesWork">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">produces work</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a music producer agent to a musical work produced.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#producedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Country">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Country</rdfs:label>
-    <rdfs:comment xml:lang="en">A sovereign political nation or country.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Location"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#City"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Festival">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Festival</rdfs:label>
-    <rdfs:comment xml:lang="en">A large-scale multi-day musical gathering hosting performances by multiple artists.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#belongsToTour">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">belongs to tour</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an individual concert/performance to the larger concert tour it forms part of.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Tour"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasPerformance"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#conferredTo">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">conferred to</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an industry award to the recipient agent or work.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:range rdf:nodeID="N7228ff22ca9b4939b3e8c4032537adc3"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#awardedWith"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Neb736cdc725c4bfca508f01e007f3b55">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#City"/>
-    <rdf:rest rdf:nodeID="Nfd4a3e456ab842cda2a98eb3583143a8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbf3d80850c5e48f8b7182ba0e93f844b">
-    <rdf:first rdf:nodeID="Nef3e9d1018b54b419093f3ad0a841195"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#startDate">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">startDate</rdfs:label>
-    <rdfs:comment xml:lang="en">Start date-time timestamp of an event or tour.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Album">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Album</rdfs:label>
-    <rdfs:comment xml:lang="en">A full-length music release packaging at least 7 audio tracks.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <owl:equivalentClass rdf:nodeID="Na3d23e97d783401b83f65d8904652987"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#genreName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">genreName</rdfs:label>
-    <rdfs:comment xml:lang="en">Canonical name of a musical genre or style.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Genre"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb094220e9307418bb6962df1e159316a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N7723b852b8104ce2ac422dd8365e42b8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Release">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Release</rdfs:label>
-    <rdfs:comment xml:lang="en">A commercial or public musical publication packaging one or more tracks.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <owl:disjointUnionOf rdf:nodeID="Nacdecccd377140f98ac66458a5bf6a04"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbf87e27bc4dd4ec6a24e036fea93e4b3">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Single"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd3387dfd065347918e486923221edad6">
-    <rdf:first rdf:nodeID="N2164f6a631b64dfb939a8a0249685366"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd91c3577e2e94ff1b62e7f5fa8da31c6">
-    <rdf:first rdf:nodeID="N0573fdd63cea425ea97ad4d6c49baff5"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8646def6f45f4d32885ad5acc6dd2c90">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#locatedIn"/>
-    <owl:hasValue rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Spain"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">has track</rdfs:label>
-    <rdfs:comment xml:lang="en">Container relation linking a musical release to an audio track it contains.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#isPartOf"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N453136edfc7b400f80acb99dfa71e0ff">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:oneOf rdf:nodeID="N69dd6b0f6080451da19fff25426fbda8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#RecordLabel">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">RecordLabel</rdfs:label>
-    <rdfs:comment xml:lang="en">A commercial company responsible for recording, publishing, and distributing music releases.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Organization"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N69dd6b0f6080451da19fff25426fbda8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardAlbumOfTheYear"/>
-    <rdf:rest rdf:nodeID="N813284bb130441ca99a33aa7c5099866"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc2601a6ca4204882973953449eda9e65">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestDanceElectronicAlbum"/>
-    <rdf:rest rdf:nodeID="N28d7fd31d8be4118909aa71441314175"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfac7b3c7ad2746a49bc63ddb4ac0607b">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist"/>
-    <rdf:rest rdf:nodeID="N914a4ce67ef545a294cbcdf7df432c5e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#isMemberOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">is member of</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an individual solo artist to the music group or band they belong to.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicGroup"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasMember"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N63d437aebec341c6ae50897aa4308f17">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack"/>
-    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:maxQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#ticketPrice">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">ticketPrice</rdfs:label>
-    <rdfs:comment xml:lang="en">Standard or base general admission ticket price.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5ac1489dd74042e5832ea15b423969a8">
-    <rdf:first rdf:nodeID="Nb947eaa6b1c946e797426f9c93f10d74"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N855fde38c62c47389ce2c84f218c7311">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdf:rest rdf:nodeID="N6030e83405554fa9b443d5ebe4984391"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0fcaa2c8885d4a52aa4297e5ba3880f8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LatinGrammyAlbumOfTheYear"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2e59dca309d445928615e2b47c331e13">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdf:rest rdf:nodeID="Na4abab0c5760439499f9c1f63b1a941c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc45eeca3cad64d97b60e6cba207e8170">
-    <rdf:first rdf:nodeID="N858df327966342568910a915cd49b6e3"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb40a26951abb47668739876c18199dbd">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdf:rest rdf:nodeID="N966dd453bf054464a57ed5d4806aca8e"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
-    <rdfs:label xml:lang="en">Music Information Representation and Live Entertainment Analytics Ontology (Schema)</rdfs:label>
-    <rdfs:comment xml:lang="en">Formal W3C OWL 2 DL schema modeling musical agents, recorded works, releases, tracks, live events, venues, geographic locations, genres, and awards.</rdfs:comment>
-    <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2.1.0</owl:versionInfo>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N813284bb130441ca99a33aa7c5099866">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardRecordOfTheYear"/>
-    <rdf:rest rdf:nodeID="N8ab1db27ba914dfda666a794f238c056"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyLegendAward">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Legend Award</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Legend Award</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb947eaa6b1c946e797426f9c93f10d74">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#isExplicit"/>
-    <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#coverArtUri">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">coverArtUri</rdfs:label>
-    <rdfs:comment xml:lang="en">Public web URL string pointing to high-resolution album artwork.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na0b7db473e284006907d5f8c82c160e2">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdf:rest rdf:nodeID="Nd3387dfd065347918e486923221edad6"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0843bd5b65f14569adfdb65e517ebb92">
-    <rdf:first rdf:nodeID="N489de467c3ca4dd49b45f677301020d9"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N00d3489a176643d68630df750663add8">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">7</owl:minQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#awardName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">awardName</rdfs:label>
-    <rdfs:comment xml:lang="en">Official title of a music industry award or distinction.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2164f6a631b64dfb939a8a0249685366">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#durationSeconds"/>
-    <owl:someValuesFrom rdf:nodeID="Ne6684eaa99f64292a9e19476b3500bfc"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#City">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">City</rdfs:label>
-    <rdfs:comment xml:lang="en">An urban municipality located within a country.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Location"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#signsAgent">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">signs agent</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a record label to an agent under its recording roster.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#RecordLabel"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#signedBy"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nbf740682fdc345089fa48c69e0c3f47a">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdf:rest rdf:nodeID="N9bd91e6b5ffe46eb82c941b76def3f00"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5115052685614505a1f4bdc83de19ca8">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdf:rest rdf:nodeID="N132d21485d454424b0268971668f9dad"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#isCoverOf">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">is cover of</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates a cover version track to the original recorded track.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:inverseOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasCover"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#hasGenre">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
-    <rdfs:label xml:lang="en">has genre</rdfs:label>
-    <rdfs:comment xml:lang="en">Relates an artist, release, or track to its musical genre classification.</rdfs:comment>
-    <rdfs:domain rdf:nodeID="N7228ff22ca9b4939b3e8c4032537adc3"/>
-    <rdfs:range rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Genre"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Track">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Track</rdfs:label>
-    <rdfs:comment xml:lang="en">An individual recorded audio song or distinct piece of music.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nba0723d649fd48b9b6b7371ffc68bc95">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Na0b7db473e284006907d5f8c82c160e2"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N592c7c9ce9674b58a39ae4bf69d363fa">
-    <rdf:first rdf:nodeID="N540865fc76d94db5ad5bae32ffff5f9f"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#CleanRelease">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">CleanRelease</rdfs:label>
-    <rdfs:comment xml:lang="en">A musical release where all constituent audio tracks are clean / non-explicit.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <owl:equivalentClass rdf:nodeID="Naea72b91ab6a4f929087d6215cbfdefa"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#stageName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">stageName</rdfs:label>
-    <rdfs:comment xml:lang="en">Public performing or artistic stage name.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naa55f95839094c11a580dcab13b23060">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdf:rest rdf:nodeID="N5ac1489dd74042e5832ea15b423969a8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestPopVocalAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Best Pop Vocal Album</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Pop Vocal Album</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N914a4ce67ef545a294cbcdf7df432c5e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Organization"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9a50a75693cb47fabbf03f8169e60c0c">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack"/>
-    <owl:allValuesFrom rdf:nodeID="N707993d0c12a4d87a530173520ce3aff"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyHallOfFame">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Hall of Fame</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Hall of Fame</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardRecordOfTheYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Record of the Year</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Record of the Year</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N402ad0924239497b87f3d64aa49efead">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestRapAlbum"/>
-    <rdf:rest rdf:nodeID="Nb3861339939a42a299e96166a103dbe8"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#durationSeconds">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">durationSeconds</rdfs:label>
-    <rdfs:comment xml:lang="en">Total playback duration in seconds.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#TouringPerformance">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">TouringPerformance</rdfs:label>
-    <rdfs:comment xml:lang="en">A live concert date that forms part of an organized international concert tour.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance"/>
-    <owl:equivalentClass rdf:nodeID="Ne3577308066c400fa02ab3846ff82c58"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb52a759ad240462296333488718ef15c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestPopVocalAlbum"/>
-    <rdf:rest rdf:nodeID="N402ad0924239497b87f3d64aa49efead"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardSongOfTheYear">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Song of the Year</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Song of the Year</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestRapAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Best Rap Album</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Rap Album</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9d266b2f9bb6448aa315c145b406970c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance"/>
-    <rdf:rest rdf:nodeID="N4fae1babc734463cba5afc696154006b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nb1940e4b081541bc80335ccbd9ede0d2">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#belongsToTour"/>
-    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Tour"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7224125e207f4940aead3c397cf1cc84">
-    <rdf:first rdf:nodeID="Nc8e04ab342a042b682907beb47c174fd"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N7a2be3218efa425080f1d7401630c855">
-    <rdf:first rdf:nodeID="N3a8762f534774200afc002619120cd18"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6b6dd738da0848e8bb89b1ab63885993">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <rdf:rest rdf:nodeID="N5fafdc267ad14e48a8408af3404537bf"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#SampledTrack">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">SampledTrack</rdfs:label>
-    <rdfs:comment xml:lang="en">A musical track that samples elements of an earlier recorded audio work.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <owl:equivalentClass rdf:nodeID="N28229c27beb5482c8010d743f190a5be"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne36e4f9dbb3a4960b70b616193255ff3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N0c7bba5d90bf4cbe92edf27ac23d95a9"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd2005b381655459d94040141ef74b132">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#AwardWinningArtist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">AwardWinningArtist</rdfs:label>
-    <rdfs:comment xml:lang="en">An artist who has been conferred at least one recognized music industry distinction.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <owl:equivalentClass rdf:nodeID="Ndf3f14d132ac4782b202441eda95cc74"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N090c5e321a544b45b2d44e4f2c2035d5">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <rdf:rest rdf:nodeID="Ncf56644acb3944d4a45c62c853f72dc1"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAward">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">GrammyAward</rdfs:label>
-    <rdfs:comment xml:lang="en">An official Grammy Award distinction awarded by the Recording Academy.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <owl:equivalentClass rdf:nodeID="N453136edfc7b400f80acb99dfa71e0ff"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Naea72b91ab6a4f929087d6215cbfdefa">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Nb1e1b22e75084e6e843daa38fdf5e35e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6c61257b4dd4457bb95393784cc02985">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#maximumCapacity"/>
-    <owl:someValuesFrom rdf:nodeID="N8df5afdbee2f4290a757b9cf00e0e21b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N489de467c3ca4dd49b45f677301020d9">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#isCoverOf"/>
-    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Agent</rdfs:label>
-    <rdfs:comment xml:lang="en">Autonomous entity capable of performing, composing, producing, or publishing musical works.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-    <owl:disjointUnionOf rdf:nodeID="Nfac7b3c7ad2746a49bc63ddb4ac0607b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N1c43ae3c1a47421eb83ec7947dec8a17">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#EP"/>
-    <rdf:rest rdf:nodeID="N3617f2345e084810870f4dfe71a449bb"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6d88687f6518412692c666abb634a69e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="Naa55f95839094c11a580dcab13b23060"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">SoloArtist</rdfs:label>
-    <rdfs:comment xml:lang="en">An individual human musician, composer, producer, or performer.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-    <owl:disjointWith rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Organization"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8c18e0bfb58f4839b6f55cb49023a1b3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#locatedIn"/>
-    <owl:someValuesFrom rdf:nodeID="N49e3da07da0d4b6db6ad18fab48c0415"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#realName">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#DatatypeProperty"/>
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
-    <rdfs:label xml:lang="en">realName</rdfs:label>
-    <rdfs:comment xml:lang="en">Legal birth name of a solo artist.</rdfs:comment>
-    <rdfs:domain rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#SoloArtist"/>
-    <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N677f276f623d47118fdf5f3fb7e8c17e">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#LivePerformance"/>
-    <rdf:rest rdf:nodeID="N8296b24a07a04f1cb6109485a9305779"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N540865fc76d94db5ad5bae32ffff5f9f">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50000</xsd:minInclusive>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nfd4a3e456ab842cda2a98eb3583143a8">
-    <rdf:first rdf:nodeID="N8646def6f45f4d32885ad5acc6dd2c90"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc5104f5033154fab993274c8f95a6c2d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#EP"/>
-    <rdf:rest rdf:nodeID="Nbf87e27bc4dd4ec6a24e036fea93e4b3"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne6684eaa99f64292a9e19476b3500bfc">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    <owl:withRestrictions rdf:nodeID="Nc45eeca3cad64d97b60e6cba207e8170"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Spain">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Country"/>
-    <rdfs:label xml:lang="en">Spain</rdfs:label>
-    <mo:placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spain</mo:placeName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0573fdd63cea425ea97ad4d6c49baff5">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack"/>
-    <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6</owl:maxQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc8e04ab342a042b682907beb47c174fd">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#tempoBPM"/>
-    <owl:someValuesFrom rdf:nodeID="N3efee495946249d9b95d822c6c15b2d1"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na148f5df737c4ad5b02f53bf91f8e426">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N090c5e321a544b45b2d44e4f2c2035d5"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#AllDisjoint_ReleaseFormats">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AllDisjointClasses"/>
-    <owl:members rdf:nodeID="Nc33fb697beb940c7a360f0ce8f242f3b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8ab1db27ba914dfda666a794f238c056">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardSongOfTheYear"/>
-    <rdf:rest rdf:nodeID="Nb52a759ad240462296333488718ef15c"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N9bd91e6b5ffe46eb82c941b76def3f00">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <rdf:rest rdf:nodeID="Nc011b1961f484ce591c46b78ec97f186"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0451f9d200d4425bbe3285b0e64f055d">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Place"/>
-    <rdf:rest rdf:nodeID="N9a4f16f55d864d18b417fef87d1f4ef7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N22dedc07bc3f4df68b121be15b63d6ea">
-    <rdf:first rdf:nodeID="N9a50a75693cb47fabbf03f8169e60c0c"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N34df6d48a8b24ec6bf4ad32dd74c4565">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N2ff7d85923ef41cb9dbb30f9c7135aef"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3a8762f534774200afc002619120cd18">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#performedBy"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Agent"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#Single">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">Single</rdfs:label>
-    <rdfs:comment xml:lang="en">A commercial or promotional release packaging at most 3 audio tracks.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Release"/>
-    <owl:equivalentClass rdf:nodeID="Nd98e3e872fbc414d88bea265721c324a"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ndf3f14d132ac4782b202441eda95cc74">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N85bb77995f754439acddf2b87f024cc9"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd469117059d447a4926ef8f9907ab456">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Festival"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nef3e9d1018b54b419093f3ad0a841195">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</xsd:minInclusive>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc011b1961f484ce591c46b78ec97f186">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent"/>
-    <rdf:rest rdf:nodeID="N0451f9d200d4425bbe3285b0e64f055d"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na9d460ea65f14e879a68ad67fecd5ff6">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdf:rest rdf:nodeID="N0843bd5b65f14569adfdb65e517ebb92"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicEvent">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <rdfs:label xml:lang="en">MusicEvent</rdfs:label>
-    <rdfs:comment xml:lang="en">A temporal occurrence in which musical works are performed or showcased.</rdfs:comment>
-    <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8688f8abd7334f30a080ac1f87ec9af7">
-    <rdf:first rdf:nodeID="N7ffb05b4df7642ccb5abdfc99e784119"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Na4abab0c5760439499f9c1f63b1a941c">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#MusicalWork"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8dd183d81b9a45ca9c0e4f99d2a814f4">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#samples"/>
-    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5f7b3d54d3f841958b385c5ba73a388e">
-    <rdf:first rdf:nodeID="N6c61257b4dd4457bb95393784cc02985"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne17c31a92e3c498da752a75e020e935e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N5115052685614505a1f4bdc83de19ca8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc33cb7925dc740fc9c4994e202dccc7e">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#awardedWith"/>
-    <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ne3577308066c400fa02ab3846ff82c58">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N677f276f623d47118fdf5f3fb7e8c17e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6030e83405554fa9b443d5ebe4984391">
-    <rdf:first rdf:nodeID="N8dd183d81b9a45ca9c0e4f99d2a814f4"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N28d7fd31d8be4118909aa71441314175">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestLatinRockOrAlternativeAlbum"/>
-    <rdf:rest rdf:nodeID="N481c56211b6b4cd095e931e71c1404b7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3efee495946249d9b95d822c6c15b2d1">
-    <rdf:type rdf:resource="http://www.w3.org/2000/01/rdf-schema#Datatype"/>
-    <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
-    <owl:withRestrictions rdf:nodeID="Nbf3d80850c5e48f8b7182ba0e93f844b"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nf3c06983379e424ba856550fa41822c5">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyLegendAward"/>
-    <rdf:rest rdf:nodeID="N0fcaa2c8885d4a52aa4297e5ba3880f8"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N3617f2345e084810870f4dfe71a449bb">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Single"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N858df327966342568910a915cd49b6e3">
-    <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</xsd:minInclusive>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N966dd453bf054464a57ed5d4806aca8e">
-    <rdf:first rdf:nodeID="N00d3489a176643d68630df750663add8"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nd98e3e872fbc414d88bea265721c324a">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N6b6dd738da0848e8bb89b1ab63885993"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N8296b24a07a04f1cb6109485a9305779">
-    <rdf:first rdf:nodeID="Nb1940e4b081541bc80335ccbd9ede0d2"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N5901a35c8b7f47499829cb2c7eafb3f7">
-    <rdf:first rdf:nodeID="Nc33cb7925dc740fc9c4994e202dccc7e"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyAwardBestDanceElectronicAlbum">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
-    <rdf:type rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Award"/>
-    <rdfs:label xml:lang="en">Grammy Award for Best Dance/Electronic Album</rdfs:label>
-    <mo:awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Dance/Electronic Album</mo:awardName>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N481c56211b6b4cd095e931e71c1404b7">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#GrammyHallOfFame"/>
-    <rdf:rest rdf:nodeID="Nf3c06983379e424ba856550fa41822c5"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Nc12f6dc8ce9a49aab91a31d2e33c65c3">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
-    <owl:onProperty rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#hasTrack"/>
-    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">4</owl:minQualifiedCardinality>
-    <owl:onClass rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N0c7bba5d90bf4cbe92edf27ac23d95a9">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Organization"/>
-    <rdf:rest rdf:nodeID="N8688f8abd7334f30a080ac1f87ec9af7"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N707993d0c12a4d87a530173520ce3aff">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:complementOf rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#ExplicitTrack"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N2ff7d85923ef41cb9dbb30f9c7135aef">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Venue"/>
-    <rdf:rest rdf:nodeID="N5f7b3d54d3f841958b385c5ba73a388e"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N6e91242a5d6e4b55b2ef8bb77e2e3e00">
-    <rdf:first rdf:resource="http://www.semanticweb.org/ontologies/2026/music-ontology#Track"/>
-    <rdf:rest rdf:nodeID="N7224125e207f4940aead3c397cf1cc84"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="Ncf56644acb3944d4a45c62c853f72dc1">
-    <rdf:first rdf:nodeID="N8c18e0bfb58f4839b6f55cb49023a1b3"/>
-    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
-  </rdf:Description>
-  <rdf:Description rdf:nodeID="N28229c27beb5482c8010d743f190a5be">
-    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
-    <owl:intersectionOf rdf:nodeID="N855fde38c62c47389ce2c84f218c7311"/>
-  </rdf:Description>
+<?xml version="1.0"?>
+<rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+         xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+         xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+         xmlns:owl="http://www.w3.org/2002/07/owl#"
+         xml:base="http://www.semanticweb.org/ontologies/2026/music-ontology"
+         xmlns="http://www.semanticweb.org/ontologies/2026/music-ontology#">
+
+<owl:Ontology rdf:about="http://www.semanticweb.org/ontologies/2026/music-ontology">
+  <rdfs:label xml:lang="en">Music Information Representation and Live Entertainment Analytics Ontology (Schema)</rdfs:label>
+  <rdfs:comment xml:lang="en">Formal W3C OWL 2 DL schema modeling musical agents, recorded works, releases, tracks, live events, venues, geographic locations, genres, and awards.</rdfs:comment>
+  <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">2.1.0</owl:versionInfo>
+</owl:Ontology>
+
+<owl:ObjectProperty rdf:about="#producedBy">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#MusicalWork"/>
+  <rdfs:range rdf:resource="#Agent"/>
+  <owl:inverseOf rdf:resource="#producesWork"/>
+  <rdfs:comment xml:lang="en">Relates a musical work (track or release) to its record producer agent.</rdfs:comment>
+  <rdfs:label xml:lang="en">producedBy</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#producesWork">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#MusicalWork"/>
+  <owl:inverseOf rdf:resource="#producedBy"/>
+  <rdfs:comment xml:lang="en">Relates a music producer agent to a musical work produced.</rdfs:comment>
+  <rdfs:label xml:lang="en">producesWork</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#publishedBy">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Release"/>
+  <rdfs:range rdf:resource="#RecordLabel"/>
+  <owl:inverseOf rdf:resource="#publishes"/>
+  <rdfs:comment xml:lang="en">Relates a commercial musical release to the record label that published it.</rdfs:comment>
+  <rdfs:label xml:lang="en">publishedBy</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#publishes">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#RecordLabel"/>
+  <rdfs:range rdf:resource="#Release"/>
+  <owl:inverseOf rdf:resource="#publishedBy"/>
+  <rdfs:label xml:lang="en">publishes</rdfs:label>
+  <rdfs:comment xml:lang="en">Relates a record label to a musical release it commercially publishes.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#signedBy">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#RecordLabel"/>
+  <owl:inverseOf rdf:resource="#signsAgent"/>
+  <rdfs:comment xml:lang="en">Relates an agent (artist or band) to the record label company under contract.</rdfs:comment>
+  <rdfs:label xml:lang="en">signedBy</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#signsAgent">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#RecordLabel"/>
+  <rdfs:range rdf:resource="#Agent"/>
+  <owl:inverseOf rdf:resource="#signedBy"/>
+  <rdfs:comment xml:lang="en">Relates a record label to an agent under its recording roster.</rdfs:comment>
+  <rdfs:label xml:lang="en">signsAgent</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#isPartOf">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="#Release"/>
+  <owl:inverseOf rdf:resource="#hasTrack"/>
+  <rdfs:comment xml:lang="en">Meronymic relation linking an individual audio track to its parent release.</rdfs:comment>
+  <rdfs:label xml:lang="en">isPartOf</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasTrack">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Release"/>
+  <rdfs:range rdf:resource="#Track"/>
+  <owl:inverseOf rdf:resource="#isPartOf"/>
+  <rdfs:comment xml:lang="en">Container relation linking a musical release to an audio track it contains.</rdfs:comment>
+  <rdfs:label xml:lang="en">hasTrack</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#heldAt">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#MusicEvent"/>
+  <rdfs:range rdf:resource="#Venue"/>
+  <owl:inverseOf rdf:resource="#hostsEvent"/>
+  <rdfs:comment xml:lang="en">Relates a live music event to the performance venue where it takes place.</rdfs:comment>
+  <rdfs:label xml:lang="en">heldAt</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hostsEvent">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Venue"/>
+  <rdfs:range rdf:resource="#MusicEvent"/>
+  <owl:inverseOf rdf:resource="#heldAt"/>
+  <rdfs:comment xml:lang="en">Relates a venue to a music event hosted.</rdfs:comment>
+  <rdfs:label xml:lang="en">hostsEvent</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasMember">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#MusicGroup"/>
+  <rdfs:range rdf:resource="#SoloArtist"/>
+  <owl:inverseOf rdf:resource="#isMemberOf"/>
+  <rdfs:comment xml:lang="en">Relates a music group or band to its constituent individual solo artists.</rdfs:comment>
+  <rdfs:label xml:lang="en">hasMember</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#samples">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="#Track"/>
+  <owl:inverseOf rdf:resource="#isSampledBy"/>
+  <rdfs:label xml:lang="en">samples</rdfs:label>
+  <rdfs:comment xml:lang="en">Relates a track to another audio track whose elements, riffs, or vocals it samples.</rdfs:comment>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#isSampledBy">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="#Track"/>
+  <owl:inverseOf rdf:resource="#samples"/>
+  <rdfs:comment xml:lang="en">Relates an original audio track to a later track that samples it.</rdfs:comment>
+  <rdfs:label xml:lang="en">isSampledBy</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#collaboratesWith">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#SymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#Agent"/>
+  <rdfs:comment xml:lang="en">Symmetric relationship representing mutual musical collaboration between agents.</rdfs:comment>
+  <rdfs:label xml:lang="en">collaboratesWith</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#composesWork">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#Track"/>
+  <owl:inverseOf rdf:resource="#composedBy"/>
+  <rdfs:comment xml:lang="en">Relates a composer agent to an audio track composed.</rdfs:comment>
+  <rdfs:label xml:lang="en">composesWork</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#composedBy">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="#Agent"/>
+  <owl:inverseOf rdf:resource="#composesWork"/>
+  <rdfs:comment xml:lang="en">Relates an audio track to the songwriter or composer agent who wrote it.</rdfs:comment>
+  <rdfs:label xml:lang="en">composedBy</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#performedBy">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#MusicalWork"/>
+  <rdfs:range rdf:resource="#Agent"/>
+  <owl:inverseOf rdf:resource="#performsWork"/>
+  <rdfs:comment xml:lang="en">Relates a musical work to the performing artist or band.</rdfs:comment>
+  <rdfs:label xml:lang="en">performedBy</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#performsWork">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="#MusicalWork"/>
+  <owl:inverseOf rdf:resource="#performedBy"/>
+  <rdfs:comment xml:lang="en">Relates a musical performing artist or band to a musical work performed.</rdfs:comment>
+  <rdfs:label xml:lang="en">performsWork</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasPerformance">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Tour"/>
+  <rdfs:range rdf:resource="#LivePerformance"/>
+  <owl:inverseOf rdf:resource="#belongsToTour"/>
+  <rdfs:comment xml:lang="en">Relates a concert tour to an individual live concert performance.</rdfs:comment>
+  <rdfs:label xml:lang="en">hasPerformance</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#belongsToTour">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#LivePerformance"/>
+  <rdfs:range rdf:resource="#Tour"/>
+  <owl:inverseOf rdf:resource="#hasPerformance"/>
+  <rdfs:comment xml:lang="en">Relates an individual concert/performance to the larger concert tour it forms part of.</rdfs:comment>
+  <rdfs:label xml:lang="en">belongsToTour</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasCover">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#InverseFunctionalProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="#Track"/>
+  <owl:inverseOf rdf:resource="#isCoverOf"/>
+  <rdfs:comment xml:lang="en">Relates an original track to a recorded cover version.</rdfs:comment>
+  <rdfs:label xml:lang="en">hasCover</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#isCoverOf">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="#Track"/>
+  <owl:inverseOf rdf:resource="#hasCover"/>
+  <rdfs:comment xml:lang="en">Relates a cover version track to the original recorded track.</rdfs:comment>
+  <rdfs:label xml:lang="en">isCoverOf</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#isMemberOf">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#SoloArtist"/>
+  <rdfs:range rdf:resource="#MusicGroup"/>
+  <owl:inverseOf rdf:resource="#hasMember"/>
+  <rdfs:comment xml:lang="en">Relates an individual solo artist to the music group or band they belong to.</rdfs:comment>
+  <rdfs:label xml:lang="en">isMemberOf</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#locatedIn">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#TransitiveProperty"/>
+  <rdfs:domain rdf:resource="#Place"/>
+  <rdfs:range rdf:resource="#Location"/>
+  <rdfs:comment xml:lang="en">Transitive geographic containment relation (Venue -&gt; City -&gt; Country =&gt; Venue locatedIn Country).</rdfs:comment>
+  <rdfs:label xml:lang="en">locatedIn</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#awardedWith">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain>
+    <owl:Class>
+      <owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Agent"/>
+        <rdf:Description rdf:about="#MusicalWork"/>
+      </owl:unionOf>
+    </owl:Class>
+  </rdfs:domain>
+  <rdfs:range rdf:resource="#Award"/>
+  <owl:inverseOf rdf:resource="#conferredTo"/>
+  <rdfs:comment xml:lang="en">Relates an agent, track, or release to an industry award, distinction, or accolade won.</rdfs:comment>
+  <rdfs:label xml:lang="en">awardedWith</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#conferredTo">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain rdf:resource="#Award"/>
+  <rdfs:range>
+    <owl:Class>
+      <owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Agent"/>
+        <rdf:Description rdf:about="#MusicalWork"/>
+      </owl:unionOf>
+    </owl:Class>
+  </rdfs:range>
+  <owl:inverseOf rdf:resource="#awardedWith"/>
+  <rdfs:comment xml:lang="en">Relates an industry award to the recipient agent or work.</rdfs:comment>
+  <rdfs:label xml:lang="en">conferredTo</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:ObjectProperty rdf:about="#hasGenre">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AsymmetricProperty"/>
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#IrreflexiveProperty"/>
+  <rdfs:domain>
+    <owl:Class>
+      <owl:unionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Agent"/>
+        <rdf:Description rdf:about="#MusicalWork"/>
+      </owl:unionOf>
+    </owl:Class>
+  </rdfs:domain>
+  <rdfs:range rdf:resource="#Genre"/>
+  <rdfs:comment xml:lang="en">Relates an artist, release, or track to its musical genre classification.</rdfs:comment>
+  <rdfs:label xml:lang="en">hasGenre</rdfs:label>
+</owl:ObjectProperty>
+
+<owl:DatatypeProperty rdf:about="#isExplicit">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#boolean"/>
+  <rdfs:label xml:lang="en">isExplicit</rdfs:label>
+  <rdfs:comment xml:lang="en">Boolean flag denoting explicit parental advisory content.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#trackCount">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Release"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="en">trackCount</rdfs:label>
+  <rdfs:comment xml:lang="en">Total number of audio tracks packaged in the release.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#title">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#MusicalWork"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">title</rdfs:label>
+  <rdfs:comment xml:lang="en">Official title of an audio track or musical release.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#tempoBPM">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="en">tempoBPM</rdfs:label>
+  <rdfs:comment xml:lang="en">Musical tempo measured in Beats Per Minute (BPM).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#upcCode">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Release"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">upcCode</rdfs:label>
+  <rdfs:comment xml:lang="en">Universal Product Code / EAN commercial barcode.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#instagramUri">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">instagramUri</rdfs:label>
+  <rdfs:comment xml:lang="en">Official Instagram social profile URL string.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#birthDate">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#SoloArtist"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  <rdfs:label xml:lang="en">birthDate</rdfs:label>
+  <rdfs:comment xml:lang="en">Date of birth for an individual human musician.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#lyrics">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">lyrics</rdfs:label>
+  <rdfs:comment xml:lang="en">Lyrical text or representative snippet.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#endDate">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#MusicEvent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="en">endDate</rdfs:label>
+  <rdfs:comment xml:lang="en">Ending date-time timestamp of an event or tour.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#placeName">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Place"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">placeName</rdfs:label>
+  <rdfs:comment xml:lang="en">Official geographic or architectural name of a place.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#isrcCode">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">isrcCode</rdfs:label>
+  <rdfs:comment xml:lang="en">International Standard Recording Code (ISRC).</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#monthlyListeners">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="en">monthlyListeners</rdfs:label>
+  <rdfs:comment xml:lang="en">Aggregate monthly public listeners or fan followers.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#maximumCapacity">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Venue"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="en">maximumCapacity</rdfs:label>
+  <rdfs:comment xml:lang="en">Maximum seating or spectator capacity of a venue.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#releaseDate">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Release"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#date"/>
+  <rdfs:label xml:lang="en">releaseDate</rdfs:label>
+  <rdfs:comment xml:lang="en">Official international commercial release date.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#startDate">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#MusicEvent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#dateTime"/>
+  <rdfs:label xml:lang="en">startDate</rdfs:label>
+  <rdfs:comment xml:lang="en">Start date-time timestamp of an event or tour.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#genreName">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Genre"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">genreName</rdfs:label>
+  <rdfs:comment xml:lang="en">Canonical name of a musical genre or style.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#ticketPrice">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#LivePerformance"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#decimal"/>
+  <rdfs:label xml:lang="en">ticketPrice</rdfs:label>
+  <rdfs:comment xml:lang="en">Standard or base general admission ticket price.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#coverArtUri">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Release"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">coverArtUri</rdfs:label>
+  <rdfs:comment xml:lang="en">Public web URL string pointing to high-resolution album artwork.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#awardName">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Award"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">awardName</rdfs:label>
+  <rdfs:comment xml:lang="en">Official title of a music industry award or distinction.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#durationSeconds">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Track"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+  <rdfs:label xml:lang="en">durationSeconds</rdfs:label>
+  <rdfs:comment xml:lang="en">Total playback duration in seconds.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#stageName">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#Agent"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">stageName</rdfs:label>
+  <rdfs:comment xml:lang="en">Public performing or artistic stage name.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:DatatypeProperty rdf:about="#realName">
+  <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#FunctionalProperty"/>
+  <rdfs:domain rdf:resource="#SoloArtist"/>
+  <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#string"/>
+  <rdfs:label xml:lang="en">realName</rdfs:label>
+  <rdfs:comment xml:lang="en">Legal birth name of a solo artist.</rdfs:comment>
+</owl:DatatypeProperty>
+
+<owl:Class rdf:about="#MusicalWork">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label xml:lang="en">MusicalWork</rdfs:label>
+  <rdfs:comment xml:lang="en">An intellectual, artistic, or acoustic musical creation.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Agent">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <owl:disjointUnionOf>
+    <rdf:Description>
+      <rdf:first rdf:resource="#SoloArtist"/>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first rdf:resource="#Organization"/>
+          <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </owl:disjointUnionOf>
+  <rdfs:label xml:lang="en">Agent</rdfs:label>
+  <rdfs:comment xml:lang="en">Autonomous entity capable of performing, composing, producing, or publishing musical works.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Release">
+  <rdfs:subClassOf rdf:resource="#MusicalWork"/>
+  <owl:disjointUnionOf>
+    <rdf:Description>
+      <rdf:first rdf:resource="#Album"/>
+      <rdf:rest>
+        <rdf:Description>
+          <rdf:first rdf:resource="#EP"/>
+          <rdf:rest>
+            <rdf:Description>
+              <rdf:first rdf:resource="#Single"/>
+              <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+            </rdf:Description>
+          </rdf:rest>
+        </rdf:Description>
+      </rdf:rest>
+    </rdf:Description>
+  </owl:disjointUnionOf>
+  <owl:disjointWith rdf:resource="#Track"/>
+  <rdfs:label xml:lang="en">Release</rdfs:label>
+  <rdfs:comment xml:lang="en">A commercial or public musical publication packaging one or more tracks.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#RecordLabel">
+  <rdfs:subClassOf rdf:resource="#Organization"/>
+  <rdfs:label xml:lang="en">RecordLabel</rdfs:label>
+  <rdfs:comment xml:lang="en">A commercial company responsible for recording, publishing, and distributing music releases.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Track">
+  <rdfs:subClassOf rdf:resource="#MusicalWork"/>
+  <rdfs:label xml:lang="en">Track</rdfs:label>
+  <rdfs:comment xml:lang="en">An individual recorded audio song or distinct piece of music.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Place">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label xml:lang="en">Place</rdfs:label>
+  <rdfs:comment xml:lang="en">A physical or administrative geographic space.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#MusicGroup">
+  <owl:disjointWith rdf:resource="#RecordLabel"/>
+  <rdfs:subClassOf rdf:resource="#Organization"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Organization"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#hasMember"/>
+          <owl:onClass rdf:resource="#SoloArtist"/>
+          <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">MusicGroup</rdfs:label>
+  <rdfs:comment xml:lang="en">An organization representing a musical band composed of 2 or more solo artists.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Organization">
+  <rdfs:subClassOf rdf:resource="#Agent"/>
+  <rdfs:label xml:lang="en">Organization</rdfs:label>
+  <rdfs:comment xml:lang="en">A formal social collective or legal corporation in the music industry.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Genre">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label xml:lang="en">Genre</rdfs:label>
+  <rdfs:comment xml:lang="en">A conventional category identifying pieces of music as belonging to a shared aesthetic tradition.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#MusicEvent">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label xml:lang="en">MusicEvent</rdfs:label>
+  <rdfs:comment xml:lang="en">A temporal occurrence in which musical works are performed or showcased.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Venue">
+  <rdfs:subClassOf rdf:resource="#Place"/>
+  <owl:disjointWith rdf:resource="#Location"/>
+  <rdfs:label xml:lang="en">Venue</rdfs:label>
+  <rdfs:comment xml:lang="en">An architectural structure, arena, stadium, concert hall, or outdoor space hosting live events.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#FastTrack">
+  <rdfs:subClassOf rdf:resource="#Track"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Track"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#tempoBPM"/>
+          <owl:someValuesFrom>
+            <rdfs:Datatype>
+              <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+              <owl:withRestrictions>
+                <rdf:Description>
+                  <rdf:first>
+                    <rdf:Description>
+                      <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">120</xsd:minInclusive>
+                    </rdf:Description>
+                  </rdf:first>
+                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                </rdf:Description>
+              </owl:withRestrictions>
+            </rdfs:Datatype>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">FastTrack</rdfs:label>
+  <rdfs:comment xml:lang="en">An up-tempo musical track with 120 or more beats per minute.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Location">
+  <rdfs:subClassOf rdf:resource="#Place"/>
+  <rdfs:label xml:lang="en">Location</rdfs:label>
+  <rdfs:comment xml:lang="en">An administrative territorial entity.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#SoloArtist">
+  <rdfs:subClassOf rdf:resource="#Agent"/>
+  <owl:disjointWith rdf:resource="#Organization"/>
+  <rdfs:label xml:lang="en">SoloArtist</rdfs:label>
+  <rdfs:comment xml:lang="en">An individual human musician, composer, producer, or performer.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Award">
+  <rdfs:subClassOf rdf:resource="http://www.w3.org/2002/07/owl#Thing"/>
+  <rdfs:label xml:lang="en">Award</rdfs:label>
+  <rdfs:comment xml:lang="en">A formal distinction, accolade, or recognition conferred upon an artist or musical work.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CollaborativeTrack">
+  <rdfs:subClassOf rdf:resource="#Track"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Track"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#performedBy"/>
+          <owl:onClass rdf:resource="#Agent"/>
+          <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">2</owl:minQualifiedCardinality>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">CollaborativeTrack</rdfs:label>
+  <rdfs:comment xml:lang="en">An audio track performed jointly by two or more artists.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#SpanishVenue">
+  <rdfs:subClassOf rdf:resource="#Venue"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Venue"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#locatedIn"/>
+          <owl:someValuesFrom>
+            <owl:Class>
+              <owl:intersectionOf rdf:parseType="Collection">
+                <rdf:Description rdf:about="#City"/>
+                <owl:Restriction>
+                  <owl:onProperty rdf:resource="#locatedIn"/>
+                  <owl:hasValue rdf:resource="#Spain"/>
+                </owl:Restriction>
+              </owl:intersectionOf>
+            </owl:Class>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">SpanishVenue</rdfs:label>
+  <rdfs:comment xml:lang="en">A performance venue situated in a city located within Spain.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Tour">
+  <rdfs:subClassOf rdf:resource="#MusicEvent"/>
+  <rdfs:label xml:lang="en">Tour</rdfs:label>
+  <rdfs:comment xml:lang="en">A planned sequence of live performances across multiple venues by an artist or group.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#LivePerformance">
+  <rdfs:subClassOf rdf:resource="#MusicEvent"/>
+  <rdfs:label xml:lang="en">LivePerformance</rdfs:label>
+  <rdfs:comment xml:lang="en">An individual concert, gig, or live stage performance.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#LongTrack">
+  <rdfs:subClassOf rdf:resource="#Track"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Track"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#durationSeconds"/>
+          <owl:someValuesFrom>
+            <rdfs:Datatype>
+              <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+              <owl:withRestrictions>
+                <rdf:Description>
+                  <rdf:first>
+                    <rdf:Description>
+                      <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">300</xsd:minInclusive>
+                    </rdf:Description>
+                  </rdf:first>
+                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                </rdf:Description>
+              </owl:withRestrictions>
+            </rdfs:Datatype>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">LongTrack</rdfs:label>
+  <rdfs:comment xml:lang="en">An audio track with a duration of 300 seconds (5 minutes) or longer.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CoverTrack">
+  <rdfs:subClassOf rdf:resource="#Track"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Track"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#isCoverOf"/>
+          <owl:someValuesFrom rdf:resource="#Track"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">CoverTrack</rdfs:label>
+  <rdfs:comment xml:lang="en">A musical track recorded as a cover version of an existing song.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Album">
+  <rdfs:subClassOf rdf:resource="#Release"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Release"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#hasTrack"/>
+          <owl:onClass rdf:resource="#Track"/>
+          <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">7</owl:minQualifiedCardinality>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">Album</rdfs:label>
+  <rdfs:comment xml:lang="en">A full-length music release packaging at least 7 audio tracks.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#ExplicitTrack">
+  <rdfs:subClassOf rdf:resource="#Track"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Track"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#isExplicit"/>
+          <owl:hasValue rdf:datatype="http://www.w3.org/2001/XMLSchema#boolean">true</owl:hasValue>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">ExplicitTrack</rdfs:label>
+  <rdfs:comment xml:lang="en">An individual audio track carrying explicit lyrics advisory content.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#EP">
+  <rdfs:subClassOf rdf:resource="#Release"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Release"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#hasTrack"/>
+          <owl:onClass rdf:resource="#Track"/>
+          <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">4</owl:minQualifiedCardinality>
+        </owl:Restriction>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#hasTrack"/>
+          <owl:onClass rdf:resource="#Track"/>
+          <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">6</owl:maxQualifiedCardinality>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">EP</rdfs:label>
+  <rdfs:comment xml:lang="en">An Extended Play release packaging between 4 and 6 audio tracks.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#MegaVenue">
+  <rdfs:subClassOf rdf:resource="#Venue"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Venue"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#maximumCapacity"/>
+          <owl:someValuesFrom>
+            <rdfs:Datatype>
+              <owl:onDatatype rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+              <owl:withRestrictions>
+                <rdf:Description>
+                  <rdf:first>
+                    <rdf:Description>
+                      <xsd:minInclusive rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">50000</xsd:minInclusive>
+                    </rdf:Description>
+                  </rdf:first>
+                  <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+                </rdf:Description>
+              </owl:withRestrictions>
+            </rdfs:Datatype>
+          </owl:someValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">MegaVenue</rdfs:label>
+  <rdfs:comment xml:lang="en">A major stadium or festival arena with spectator capacity of at least 50,000.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Country">
+  <rdfs:subClassOf rdf:resource="#Location"/>
+  <owl:disjointWith rdf:resource="#City"/>
+  <rdfs:label xml:lang="en">Country</rdfs:label>
+  <rdfs:comment xml:lang="en">A sovereign political nation or country.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#City">
+  <rdfs:subClassOf rdf:resource="#Location"/>
+  <rdfs:label xml:lang="en">City</rdfs:label>
+  <rdfs:comment xml:lang="en">An urban municipality located within a country.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Festival">
+  <rdfs:subClassOf rdf:resource="#MusicEvent"/>
+  <rdfs:label xml:lang="en">Festival</rdfs:label>
+  <rdfs:comment xml:lang="en">A large-scale multi-day musical gathering hosting performances by multiple artists.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#Single">
+  <rdfs:subClassOf rdf:resource="#Release"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Release"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#hasTrack"/>
+          <owl:onClass rdf:resource="#Track"/>
+          <owl:maxQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">3</owl:maxQualifiedCardinality>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">Single</rdfs:label>
+  <rdfs:comment xml:lang="en">A commercial or promotional release packaging at most 3 audio tracks.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#CleanRelease">
+  <rdfs:subClassOf rdf:resource="#Release"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Release"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#hasTrack"/>
+          <owl:allValuesFrom>
+            <owl:Class>
+              <owl:complementOf rdf:resource="#ExplicitTrack"/>
+            </owl:Class>
+          </owl:allValuesFrom>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">CleanRelease</rdfs:label>
+  <rdfs:comment xml:lang="en">A musical release where all constituent audio tracks are clean / non-explicit.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#TouringPerformance">
+  <rdfs:subClassOf rdf:resource="#LivePerformance"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#LivePerformance"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#belongsToTour"/>
+          <owl:someValuesFrom rdf:resource="#Tour"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">TouringPerformance</rdfs:label>
+  <rdfs:comment xml:lang="en">A live concert date that forms part of an organized international concert tour.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#SampledTrack">
+  <rdfs:subClassOf rdf:resource="#Track"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Track"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#samples"/>
+          <owl:someValuesFrom rdf:resource="#Track"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">SampledTrack</rdfs:label>
+  <rdfs:comment xml:lang="en">A musical track that samples elements of an earlier recorded audio work.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#AwardWinningArtist">
+  <rdfs:subClassOf rdf:resource="#Agent"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:intersectionOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#Agent"/>
+        <owl:Restriction>
+          <owl:onProperty rdf:resource="#awardedWith"/>
+          <owl:someValuesFrom rdf:resource="#Award"/>
+        </owl:Restriction>
+      </owl:intersectionOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">AwardWinningArtist</rdfs:label>
+  <rdfs:comment xml:lang="en">An artist who has been conferred at least one recognized music industry distinction.</rdfs:comment>
+</owl:Class>
+
+<owl:Class rdf:about="#GrammyAward">
+  <rdfs:subClassOf rdf:resource="#Award"/>
+  <owl:equivalentClass>
+    <owl:Class>
+      <owl:oneOf rdf:parseType="Collection">
+        <rdf:Description rdf:about="#GrammyAwardAlbumOfTheYear"/>
+        <rdf:Description rdf:about="#GrammyAwardRecordOfTheYear"/>
+        <rdf:Description rdf:about="#GrammyAwardSongOfTheYear"/>
+        <rdf:Description rdf:about="#GrammyAwardBestPopVocalAlbum"/>
+        <rdf:Description rdf:about="#GrammyAwardBestRapAlbum"/>
+        <rdf:Description rdf:about="#GrammyAwardBestRapSong"/>
+        <rdf:Description rdf:about="#GrammyAwardBestDanceElectronicAlbum"/>
+        <rdf:Description rdf:about="#GrammyAwardBestLatinRockOrAlternativeAlbum"/>
+        <rdf:Description rdf:about="#GrammyHallOfFame"/>
+        <rdf:Description rdf:about="#GrammyLegendAward"/>
+        <rdf:Description rdf:about="#LatinGrammyAlbumOfTheYear"/>
+      </owl:oneOf>
+    </owl:Class>
+  </owl:equivalentClass>
+  <rdfs:label xml:lang="en">GrammyAward</rdfs:label>
+  <rdfs:comment xml:lang="en">An official Grammy Award distinction awarded by the Recording Academy.</rdfs:comment>
+</owl:Class>
+
+<owl:AllDisjointClasses rdf:about="#AllDisjoint_MusicEvents">
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#LivePerformance"/>
+    <rdf:Description rdf:about="#Tour"/>
+    <rdf:Description rdf:about="#Festival"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses rdf:about="#AllDisjoint_TopLevel">
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Agent"/>
+    <rdf:Description rdf:about="#MusicalWork"/>
+    <rdf:Description rdf:about="#MusicEvent"/>
+    <rdf:Description rdf:about="#Place"/>
+    <rdf:Description rdf:about="#Genre"/>
+    <rdf:Description rdf:about="#Award"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:AllDisjointClasses rdf:about="#AllDisjoint_ReleaseFormats">
+  <owl:members rdf:parseType="Collection">
+    <rdf:Description rdf:about="#Album"/>
+    <rdf:Description rdf:about="#EP"/>
+    <rdf:Description rdf:about="#Single"/>
+  </owl:members>
+</owl:AllDisjointClasses>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardBestRapSong">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Best Rap Song</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Rap Song</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#LatinGrammyAlbumOfTheYear">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Latin Grammy Award for Album of the Year</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Latin Grammy Award for Album of the Year</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardAlbumOfTheYear">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Album of the Year</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Album of the Year</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardBestLatinRockOrAlternativeAlbum">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Best Latin Rock or Alternative Album</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Latin Rock or Alternative Album</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#Spain">
+  <rdf:type rdf:resource="#Country"/>
+  <rdfs:label xml:lang="en">Spain</rdfs:label>
+  <placeName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Spain</placeName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardBestDanceElectronicAlbum">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Best Dance/Electronic Album</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Dance/Electronic Album</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardRecordOfTheYear">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Record of the Year</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Record of the Year</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyLegendAward">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Legend Award</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Legend Award</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardBestPopVocalAlbum">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Best Pop Vocal Album</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Pop Vocal Album</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyHallOfFame">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Hall of Fame</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Hall of Fame</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardBestRapAlbum">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Best Rap Album</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Best Rap Album</awardName>
+</owl:NamedIndividual>
+
+<owl:NamedIndividual rdf:about="#GrammyAwardSongOfTheYear">
+  <rdf:type rdf:resource="#Award"/>
+  <rdfs:label xml:lang="en">Grammy Award for Song of the Year</rdfs:label>
+  <awardName rdf:datatype="http://www.w3.org/2001/XMLSchema#string">Grammy Award for Song of the Year</awardName>
+</owl:NamedIndividual>
+
+
 </rdf:RDF>
