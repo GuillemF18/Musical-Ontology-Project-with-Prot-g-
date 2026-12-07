@@ -10,8 +10,8 @@
 
 ```text
 .
-├── README.md                  # Single project & query guide (this file)
-├── report.pdf                 # Final academic report (design, metrics, reasoning, CQs, AI reflection)
+├── README.md                  # Project overview & competency questions guide
+├── report.pdf                 # Final report (design decisions, metrics, reasoning, CQs, AI reflection)
 ├── ontology/
 │   ├── music_schema.owl       # OWL 2 DL schema (TBox + definitional individuals, RDF/XML)
 │   └── music_ontology.owl     # Populated OWL 2 ontology (schema + dataset, RDF/XML)
@@ -23,10 +23,7 @@
 │   ├── places.csv             # Countries, cities, venues, capacities, containment
 │   └── awards_genres.csv      # Industry awards and musical genres
 ├── scripts/
-│   ├── create_schema.py       # Builds ontology/music_schema.owl in RDF/XML
-│   ├── populate_ontology.py   # Owlready2 script: loads schema, reads data/*.csv, saves music_ontology.owl
-│   ├── generate_report.py     # Generates report.pdf directly from ontology metrics and diagrams
-│   └── run_all.py             # End-to-end runner (schema -> populate -> CQ3-CQ6 tests)
+│   └── populate_ontology.py   # Owlready2 script: loads music_schema.owl + data/*.csv -> music_ontology.owl
 └── queries/
     ├── cq1.txt                # Competency Question 1 (DL Query - Manchester syntax)
     ├── cq2.txt                # Competency Question 2 (DL Query - Manchester syntax)
@@ -34,7 +31,7 @@
     ├── cq4.sparql             # Competency Question 4 (SPARQL multi-hop traversal query)
     ├── cq5.py                 # Competency Question 5 (Python + Owlready2 explicit track analytics)
     ├── cq6.py                 # Competency Question 6 (Python + Owlready2 Spanish tour capacity)
-    └── run_sparql.py          # Executes cq3.sparql and cq4.sparql over ontology/music_ontology.owl
+    └── run_sparql.py          # Helper script to execute cq3.sparql and cq4.sparql via rdflib
 ```
 
 ---
@@ -64,24 +61,18 @@
 
 ---
 
-## 4. Quick Start & Empty-Folder Verification
+## 4. How to Run (Empty-Folder Verification)
 
-Requirements: Python 3.10+ with `owlready2` and `rdflib` (`reportlab` and `matplotlib` only if regenerating `report.pdf`).
+Requirements: Python 3.10+ with `owlready2` and `rdflib`.
 
 ```bash
-# 1. Build schema (ontology/music_schema.owl)
-python scripts/create_schema.py
-
-# 2. Populate ontology from data/*.csv using Owlready2 (ontology/music_ontology.owl)
+# 1. Populate ontology/music_ontology.owl from ontology/music_schema.owl and data/*.csv
 python scripts/populate_ontology.py
 
-# 3. Execute SPARQL and Owlready2 competency questions
+# 2. Execute SPARQL and Owlready2 competency questions
 python queries/run_sparql.py
 python queries/cq5.py
 python queries/cq6.py
-
-# Or run the entire pipeline in one command:
-python scripts/run_all.py
 ```
 
 To inspect reasoning in **Protégé 5.6+**: open `ontology/music_ontology.owl`, select **Reasoner -> HermiT -> Start reasoner**, inspect the **Inferred Class Hierarchy**, and execute `queries/cq1.txt` and `queries/cq2.txt` in the **DL Query** tab.
